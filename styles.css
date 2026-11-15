@@ -15,7 +15,7 @@
 
 /* 화면 짜임: 첫 화면과 맨 끝은 밤하늘, 그 사이 본문은 지평선 위로 떠오른 낮의 땅.
    글꼴은 세 가지 목소리로 나눈다. 이름과 제목은 Hahmlet, 설명은 IBM Plex Sans KR,
-   잰 값(응답 시간·날짜·커밋 수)은 IBM Plex Mono. */
+   잰 값(날짜·커밋 수)은 IBM Plex Mono. */
 :root {
   --paper: #EEECF6;      /* 낮의 땅 */
   --card: #F9F8FD;       /* 종이 위에 얹는 밝은 면 */
@@ -28,14 +28,8 @@
   --night-line: rgba(233, 231, 245, 0.13);
   --night-text: #EDEBF8;
   --night-muted: #A9A5C4;
-  --signal: #12795A;     /* 응답(밝은 바탕) */
-  --signal-bright: #3DDC97; /* 응답(어두운 바탕) */
+  --signal: #12795A;     /* 출처 표시 */
   --star: #F1B52E;       /* 강조: 별빛·형광펜 */
-  --planet-sea: #A79BE6; /* 첫 화면 행성: 바다 */
-  --planet-air: #8F7CFF; /* 행성 대기 빛 */
-  --planet-dawn: #FFD9A0; /* 해 쪽 가장자리 */
-  --fail: #C2410C;
-  --fail-bright: #FF9B7A;
 
   --font-display: "Hahmlet", "Apple SD Gothic Neo", "Noto Serif KR", serif;
   --font-body: "IBM Plex Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", system-ui, sans-serif;
@@ -132,8 +126,8 @@ a { color: inherit; }
 }
 .brand__mark {
   width: 10px; height: 10px; border-radius: 50%;
-  background: var(--signal-bright);
-  box-shadow: 0 0 0 4px rgba(61, 220, 151, 0.16), 0 0 14px 2px rgba(61, 220, 151, 0.5);
+  background: var(--star);
+  box-shadow: 0 0 0 4px rgba(241, 181, 46, 0.16), 0 0 14px 2px rgba(241, 181, 46, 0.5);
   align-self: center;
 }
 .brand__name { font-family: var(--font-display); font-weight: 700; font-size: 1.2rem; }
@@ -162,8 +156,9 @@ a { color: inherit; }
   position: relative;
   overflow: hidden;
   color: var(--night-text);
-  padding-top: clamp(20px, 3.4vw, 48px);
-  padding-bottom: calc(var(--horizon) + clamp(36px, 5vw, 64px));
+  padding-top: clamp(28px, 4.6vw, 68px);
+  /* 사진 아랫부분이 지평선 뒤로 조금 잠기게, 지평선 높이보다 덜 띄운다 */
+  padding-bottom: calc(var(--horizon) * 0.8);
   background:
     radial-gradient(46% 22% at 50% 100%, rgba(255, 214, 150, 0.16), transparent 74%),   /* 지평선 너머 새벽빛 */
     radial-gradient(120% 58% at 50% 100%, rgba(132, 112, 255, 0.36), transparent 76%),
@@ -205,6 +200,7 @@ a { color: inherit; }
   transform: translateX(-50%);
   background: var(--paper);
   border-radius: 50% 50% 0 0 / 100% 100% 0 0;
+  z-index: 1; /* 떠오르는 사진들보다 앞 */
   box-shadow:
     0 -1.5px 0 0 rgba(255, 247, 228, 0.95),
     0 -3px 14px 0 rgba(255, 226, 170, 0.45),
@@ -221,10 +217,12 @@ a { color: inherit; }
     0 22px 70px 0 rgba(150, 132, 255, 0.42);
 }
 
-.hero__top {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  gap: 20px;
+/* 글은 가운데로 모은다 */
+.hero__copy {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
 }
 
 .eyebrow {
@@ -259,11 +257,12 @@ a { color: inherit; }
 .hero__actions {
   display: flex;
   flex-wrap: wrap;
+  justify-content: center;
   gap: 12px;
   margin-top: 32px;
 }
 
-/* 첫 화면 글은 차례로 떠오른다 */
+/* 처음 열면 글이 먼저 떠오르고, 이어서 사진이 지평선 뒤에서 올라온다 */
 @keyframes rise {
   from { opacity: 0; transform: translateY(14px); }
 }
@@ -271,6 +270,127 @@ a { color: inherit; }
 .hero__copy > :nth-child(2) { animation-delay: 0.08s; }
 .hero__copy > :nth-child(3) { animation-delay: 0.18s; }
 .hero__copy > :nth-child(4) { animation-delay: 0.26s; }
+
+/* ───────── 다이얼 ─────────
+   작품 화면을 큰 원 위에 둘러 세운다. 가운데 장이 가장 높고, 양옆으로 갈수록 기울면서
+   지평선 뒤로 더 잠긴다. 끌거나 화살표로 돌리고(main.js), 한 장을 누르면 그 작품 소개로 간다.
+   main.js가 장마다 --i(가운데에서 몇 장 떨어졌는지), --o(불투명도), --z(앞뒤 순서)를 적는다.
+   스크립트가 안 돌면 index.html에 적어 둔 --i 그대로 앞쪽 다섯 장이 보인다. */
+.fan {
+  --w: clamp(176px, 21vw, 310px);   /* 사진 한 장 너비 */
+  --step: 6.6deg;                    /* 이웃한 장 사이 각도 (main.js의 STEP_DEG와 같아야 한다) */
+  --r: calc(var(--w) * 7.5);         /* 사진 아래에서 원 중심까지 (main.js의 R_PER_W와 같아야 한다) */
+  z-index: 0;
+  margin-top: clamp(28px, 3.6vw, 48px);
+  cursor: grab;
+  touch-action: pan-y; /* 세로로 밀면 페이지가 내려가고, 가로로 끌면 돈다 */
+  user-select: none;
+  -webkit-user-select: none;
+}
+.fan.is-dragging { cursor: grabbing; }
+.fan.is-dragging .fan__link { pointer-events: none; }
+
+.fan__ctrl {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  margin-bottom: clamp(26px, 3vw, 38px);
+}
+.fan__hint { font-size: 0.8rem; color: var(--night-muted); }
+.fan__btn {
+  width: 34px;
+  height: 34px;
+  padding: 0;
+  border: 1px solid rgba(233, 231, 245, 0.28);
+  border-radius: 50%;
+  background: transparent;
+  color: var(--night-text);
+  font: 500 0.95rem var(--font-mono);
+  line-height: 1;
+  cursor: pointer;
+  transition: background-color 0.15s, border-color 0.15s;
+}
+.fan__btn:hover { background: rgba(233, 231, 245, 0.1); border-color: rgba(233, 231, 245, 0.6); }
+/* 돌리는 스크립트가 없으면 조작 줄은 숨긴다 */
+.fan:not(.is-live) .fan__ctrl { visibility: hidden; }
+
+.fan__list {
+  position: relative;
+  height: calc(var(--w) * 0.625);
+}
+.fan__item {
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  width: var(--w);
+  margin-left: calc(var(--w) / -2);
+  z-index: var(--z, auto);
+  opacity: var(--o, 1);
+  transform-origin: 50% calc(100% + var(--r));
+  transform: rotate(calc(var(--i) * var(--step)));
+  will-change: transform;
+}
+/* 처음 열 때 가운데부터 차례로 지평선 뒤에서 올라온다 */
+.fan__list.is-rising .fan__item {
+  animation: fan-rise 1s cubic-bezier(0.2, 0.7, 0.2, 1) backwards;
+  animation-delay: calc(0.3s + var(--d, 0) * 0.11s);
+}
+@keyframes fan-rise {
+  from { opacity: 0; transform: rotate(calc(var(--i) * var(--step))) translateY(calc(var(--w) * 0.4)); }
+}
+
+.fan__link {
+  position: relative;
+  display: block;
+  border-radius: 12px;
+  text-decoration: none;
+  box-shadow:
+    0 0 0 1px rgba(233, 231, 245, 0.16),
+    0 -10px 50px -6px rgba(150, 132, 255, 0.35),
+    0 28px 50px -18px rgba(8, 6, 24, 0.7);
+  transition: transform 0.4s cubic-bezier(0.2, 0.7, 0.2, 1), box-shadow 0.4s;
+}
+.fan__link:hover,
+.fan__link:focus-visible {
+  transform: translateY(calc(var(--w) * -0.07));
+  box-shadow:
+    0 0 0 1px rgba(233, 231, 245, 0.45),
+    0 -12px 60px -4px rgba(150, 132, 255, 0.55),
+    0 28px 50px -18px rgba(8, 6, 24, 0.7);
+}
+.fan__link img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  object-position: top center;
+  border-radius: 12px;
+  -webkit-user-drag: none;
+}
+/* 이름표: 사진 위 모서리에 걸친다. 가운데 온 장은 노랗게 */
+.fan__name {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  transform: translate(-50%, -50%);
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: rgba(18, 16, 39, 0.86);
+  box-shadow: 0 0 0 1px rgba(233, 231, 245, 0.16);
+  color: var(--night-text);
+  font-size: clamp(0.62rem, 0.5vw + 0.5rem, 0.78rem);
+  font-weight: 500;
+  line-height: 1.5;
+  white-space: nowrap;
+  transition: background-color 0.25s, color 0.25s, box-shadow 0.25s;
+}
+.fan__link:hover .fan__name,
+.fan__link:focus-visible .fan__name { box-shadow: 0 0 0 1px rgba(233, 231, 245, 0.6); }
+.fan__item.is-center .fan__name {
+  background: var(--star);
+  color: var(--ink);
+  box-shadow: none;
+}
 
 /* 버튼 (밤하늘 위에서만 쓴다) */
 .btn {
@@ -290,223 +410,10 @@ a { color: inherit; }
 .btn--line:hover { border-color: var(--night-text); background: rgba(233, 231, 245, 0.07); }
 .btn:active { transform: translateY(1px); }
 
-/* ───────── 작은 행성(three.js): 높이 뜬 불빛일수록 늦게 응답한 곳 ───────── */
-.sky { margin-inline: calc(-1 * var(--gutter)); }
-.sky[hidden] { display: none; }
-.sky__stage {
-  position: relative;
-  aspect-ratio: 5 / 4;
-  overflow: hidden;
-  cursor: grab;
-  touch-action: pan-y; /* 세로로 밀면 페이지가 내려가고, 가로로 끌면 돈다 */
-  user-select: none;
-  -webkit-user-select: none;
-}
-.sky__stage.is-pointing { cursor: pointer; }
-.sky__stage.is-dragging { cursor: grabbing; }
-.sky__stage canvas {
-  display: block;
-  width: 100%;
-  height: 100%;
-  opacity: 0;
-  transition: opacity 0.9s ease;
-}
-.sky__stage.is-ready canvas { opacity: 1; }
-.sky__labels { position: absolute; inset: 0; pointer-events: none; }
-.sky__label {
-  position: absolute;
-  left: 0;
-  top: 0;
-  font-family: var(--font-body);
-  font-size: 0.76rem;
-  font-weight: 500;
-  line-height: 1.2;
-  color: var(--night-text);
-  white-space: nowrap;
-  /* 밝은 땅 위에서도 읽히게 어두운 꼬리표로 */
-  padding: 3px 9px;
-  border-radius: 999px;
-  background: rgba(18, 16, 39, 0.78);
-  box-shadow: 0 0 0 1px rgba(233, 231, 245, 0.14);
-  will-change: transform;
-  transition: opacity 0.2s;
-}
-.sky__label[data-state="wait"] { color: var(--night-muted); }
-.sky__ms {
-  margin-left: 0.45em;
-  font-size: 0.94em;
-  font-family: var(--font-mono);
-  font-variant-numeric: tabular-nums;
-  color: var(--signal-bright);
-}
-.sky__label[data-state="run"] .sky__ms { color: var(--star); }
-.sky__label[data-state="fail"] .sky__ms { color: var(--fail-bright); }
-.sky__label[data-state="wait"] .sky__ms { color: var(--night-muted); }
-.sky__label.is-hot { color: #fff; z-index: 1; background: rgba(18, 16, 39, 0.94); box-shadow: 0 0 0 1px rgba(233, 231, 245, 0.45); }
-.sky__label.is-hidden { opacity: 0; }
-.sky__cap {
-  margin-top: -6px;
-  padding-inline: var(--gutter);
-  font-size: 0.78rem;
-  line-height: 1.5;
-  text-align: center;
-  color: var(--night-muted);
-}
-
-/* ───────── 응답 기록 ───────── */
-.record {
-  margin-top: clamp(28px, 4vw, 44px);
-  padding-top: 20px;
-  border-top: 1px solid var(--night-line);
-}
-
-.record__head {
-  display: flex;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 4px 18px;
-}
-.record__title { font-family: var(--font-display); font-weight: 700; font-size: 1.3rem; }
-.record__when {
-  font-family: var(--font-mono);
-  font-size: 0.78rem;
-  color: var(--night-muted);
-}
-
-.record__btn {
-  margin-left: auto;
-  min-height: 46px;
-  padding: 0 24px;
-  border: 0;
-  border-radius: 999px;
-  background: var(--star);
-  color: var(--ink);
-  font: 600 0.98rem var(--font-body);
-  cursor: pointer;
-  box-shadow: 0 0 0 0 rgba(241, 181, 46, 0.5), 0 10px 30px -10px rgba(241, 181, 46, 0.6);
-  transition: filter 0.15s, transform 0.15s, box-shadow 0.25s;
-}
-.record__btn:hover { filter: brightness(1.07); box-shadow: 0 0 0 5px rgba(241, 181, 46, 0.18), 0 10px 30px -8px rgba(241, 181, 46, 0.7); }
-.record__btn:active { transform: translateY(1px); }
-.record__btn:disabled { cursor: progress; filter: saturate(0.6); }
-
-.record__note {
-  margin-top: 10px;
-  max-width: 46em;
-  min-height: 3.2em;
-  font-size: 0.92rem;
-  line-height: 1.6;
-  color: var(--night-muted);
-}
-
-.record__list {
-  margin-top: 14px;
-  border-top: 1px solid var(--night-line);
-  container-type: inline-size; /* 목록 너비에 따라 기록 막대를 같은 줄/아래 줄에 둔다 */
-}
-
-.ping {
-  display: grid;
-  grid-template-columns: auto 1fr auto;
-  align-items: center;
-  gap: 12px;
-  padding: 10px 2px;
-  border-bottom: 1px solid var(--night-line);
-  transition: background-color 0.15s;
-}
-.ping.is-hot { background: rgba(233, 231, 245, 0.07); }
-.ping__name { font-size: 0.97rem; font-weight: 500; }
-.ping__status {
-  font-family: var(--font-mono);
-  word-spacing: -0.2em;
-  font-variant-numeric: tabular-nums;
-  font-size: 0.84rem;
-  font-weight: 500;
-  color: var(--signal-bright);
-  white-space: nowrap;
-}
-
-.dot {
-  width: 8px; height: 8px; border-radius: 50%;
-  background: var(--signal-bright);
-  box-shadow: 0 0 10px 1px rgba(61, 220, 151, 0.55);
-  transition: background-color 0.2s, box-shadow 0.2s;
-}
-
-/* 행 상태: 상태는 .js-status의 data-state로 표시 */
-.ping:has(.js-status[data-state="wait"]) .dot { background: var(--night-muted); box-shadow: none; }
-.ping:has(.js-status[data-state="run"]) .dot { background: var(--star); box-shadow: 0 0 12px 2px rgba(241, 181, 46, 0.6); animation: twinkle 0.8s ease-in-out infinite; }
-.ping:has(.js-status[data-state="fail"]) .dot { background: var(--fail-bright); box-shadow: none; }
-.ping__status[data-state="wait"] { color: var(--night-muted); }
-.ping__status[data-state="run"] { color: var(--star); }
-.ping__status[data-state="fail"] { color: var(--fail-bright); }
-
-@keyframes twinkle { 50% { opacity: 0.35; } }
-
-/* 쌓아 둔 기록: 막대 하나가 한 번 잰 기록 (main.js가 data/pings.json을 읽어 그림) */
-/* 목록이 좁으면 막대는 이름 아래 줄에 둔다 */
-.record__list.has-log .ping {
-  grid-template-areas: "dot name status" ". log log";
-  row-gap: 5px;
-}
-.record__list.has-log .dot { grid-area: dot; }
-.record__list.has-log .ping__name { grid-area: name; }
-.record__list.has-log .ping__status { grid-area: status; }
-.ping__log {
-  grid-area: log;
-  display: flex;
-  align-items: center;
-  gap: 2px;
-  height: 13px;
-}
-.ping__log i,
-.log-key {
-  flex: none;
-  width: 3px;
-  height: 9px;
-  border-radius: 1.5px;
-  background: var(--signal-bright);
-  opacity: 0.5;
-}
-.ping__log i[data-k="wake"], .log-key[data-k="wake"] { background: var(--star); opacity: 0.85; }
-/* 응답 없음은 색만이 아니라 길이로도 구분되게 위아래로 길게 */
-.ping__log i[data-k="fail"], .log-key[data-k="fail"] { height: 13px; background: var(--fail-bright); opacity: 1; }
-.ping__log i[data-k="none"] { height: 2px; background: var(--night-muted); opacity: 0.35; }
-/* 목록이 넉넉하면 막대를 이름과 같은 줄에 둔다 */
-@container (min-width: 380px) {
-  .record__list.has-log .ping {
-    grid-template-areas: "dot name log status";
-    grid-template-columns: auto minmax(0, 1fr) auto auto;
-  }
-  /* 응답 시간 칸 너비를 맞춰 줄마다 막대가 같은 세로줄에 서게 한다 */
-  .record__list.has-log .ping__status { min-width: 6.4em; text-align: right; }
-}
-@container (min-width: 380px) and (max-width: 459px) {
-  .ping__log { gap: 1.5px; }
-  .ping__log i { width: 2px; }
-}
-.ping.is-hot .ping__log i[data-k="ok"] { opacity: 0.85; }
-.log-key {
-  display: inline-block;
-  height: 9px;
-  margin: 0 5px 0 0;
-  vertical-align: -1px;
-}
-.log-key[data-k="ok"] { opacity: 0.8; }
-
-.record__fine {
-  margin-top: 14px;
-  max-width: 62em;
-  font-size: 0.8rem;
-  line-height: 1.6;
-  color: var(--night-muted);
-}
-.record__key { display: flex; flex-wrap: wrap; gap: 4px 16px; margin-bottom: 6px; color: var(--night-text); }
-
 /* ───────── 섹션 ───────── */
 .section { padding-top: var(--section-gap); scroll-margin-top: 0; }
 /* 지평선 바로 아래 첫 섹션은 덜 띄운다 */
-.hero + .section { padding-top: clamp(28px, 4vw, 56px); }
+.hero + .section { padding-top: clamp(36px, 5vw, 72px); }
 .section--how { padding-bottom: clamp(56px, 7vw, 104px); }
 
 .section-head {
@@ -544,6 +451,7 @@ a { color: inherit; }
    상자에 넣지 않는다. 화면 사진은 땅 위에 놓인 인화지처럼 두고,
    사진 아래 한 줄에 잰 값(응답 시간·커밋 수·날짜)을 고정폭 글꼴로 적는다. */
 .card {
+  scroll-margin-top: clamp(28px, 6vh, 64px); /* 다이얼에서 눌러 왔을 때 위에 숨을 틈 */
   display: flex;
   flex-direction: column;
   gap: 24px;
@@ -591,33 +499,6 @@ a { color: inherit; }
   color: var(--muted);
 }
 
-/* 응답 칩: 초록 점 + 잰 값 */
-.chip {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  font-family: var(--font-mono);
-  font-variant-numeric: tabular-nums;
-  word-spacing: -0.2em;
-  font-size: 0.76rem;
-  font-weight: 500;
-  line-height: 1.6;
-  color: var(--signal);
-  white-space: nowrap;
-}
-.chip::before {
-  content: "";
-  width: 7px; height: 7px; border-radius: 50%;
-  background: var(--signal);
-  box-shadow: 0 0 0 3px rgba(18, 121, 90, 0.14);
-}
-.chip[data-state="run"] { color: #8A6100; }
-.chip[data-state="run"]::before { background: var(--star); box-shadow: 0 0 0 3px rgba(241, 181, 46, 0.25); animation: twinkle 0.8s ease-in-out infinite; }
-.chip[data-state="fail"] { color: var(--fail); }
-.chip[data-state="fail"]::before { background: var(--fail); box-shadow: none; }
-.chip[data-state="wait"] { color: var(--muted); }
-.chip[data-state="wait"]::before { background: var(--muted); box-shadow: none; }
-
 .card__body {
   display: flex;
   flex-direction: column;
@@ -638,6 +519,7 @@ a { color: inherit; }
   line-height: 1.22;
   letter-spacing: -0.014em;
   margin-top: -6px;
+  scroll-margin-top: clamp(96px, 16vh, 180px); /* 첫 화면 사진을 눌러 왔을 때 사진 위쪽까지 보이게 */
 }
 .card__text { font-size: 1rem; }
 .card__note { font-size: 0.92rem; color: var(--muted); line-height: 1.68; }
@@ -765,14 +647,6 @@ a.link:not(.link--go):hover { background-image: linear-gradient(var(--ink), var(
 }
 .connect__btn:hover { background: rgba(233, 231, 245, 0.08); }
 .connect__btn:focus-visible { outline-color: var(--star); }
-.connect__status { margin-top: 10px; }
-.connect .chip { color: var(--signal-bright); }
-.connect .chip::before { background: var(--signal-bright); box-shadow: 0 0 8px rgba(61, 220, 151, 0.7); }
-.connect .chip[data-state="run"] { color: var(--star); }
-.connect .chip[data-state="fail"] { color: var(--fail-bright); }
-.connect .chip[data-state="fail"]::before { background: var(--fail-bright); box-shadow: none; }
-.connect .chip[data-state="wait"] { color: var(--night-muted); }
-.connect .chip[data-state="wait"]::before { background: var(--night-muted); box-shadow: none; }
 
 /* 사용 예(법령 MCP): 사진 자리에 놓는 대화 한 토막 */
 .demo {
@@ -967,25 +841,6 @@ a.link:not(.link--go):hover { background-image: linear-gradient(var(--ink), var(
 }
 
 @media (min-width: 1024px) {
-  /* 첫 화면: 왼쪽 글, 오른쪽 응답 거리. 그림은 화면 오른쪽 끝 쪽으로 조금 삐져나간다 */
-  .hero__top {
-    grid-template-columns: minmax(0, 1.04fr) minmax(0, 1fr);
-    align-items: center;
-    column-gap: 16px;
-  }
-  .sky { margin-inline: 0 clamp(-96px, -5.5vw, -24px); }
-  .sky__stage { aspect-ratio: 5 / 4; }
-  .sky__cap { padding-inline: 0; }
-
-  /* 응답 기록: 여덟 곳을 두 줄로 */
-  .record__list {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    grid-template-rows: repeat(4, auto);
-    grid-auto-flow: column;
-    column-gap: clamp(40px, 5vw, 72px);
-  }
-
   .card--feature {
     display: grid;
     grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
@@ -1003,11 +858,6 @@ a.link:not(.link--go):hover { background-image: linear-gradient(var(--ink), var(
   }
 }
 
-/* 태블릿: 그림이 너무 높아지지 않게 */
-@media (min-width: 620px) and (max-width: 1023px) {
-  .sky__stage { aspect-ratio: 16 / 9; max-height: 440px; width: 100%; }
-}
-
 /* ───────── 좁은 화면 ───────── */
 @media (max-width: 760px) {
   .grid,
@@ -1015,15 +865,7 @@ a.link:not(.link--go):hover { background-image: linear-gradient(var(--ink), var(
   .site-header__inner { flex-direction: column; align-items: flex-start; gap: 10px; }
   .site-nav { width: calc(100% + var(--gutter)); margin-left: -13px; padding-right: var(--gutter); }
   .kit__row { grid-template-columns: 1fr; }
-  .record__btn { margin-left: 0; width: 100%; margin-top: 10px; }
-  .record__head { gap: 2px 14px; }
   .demo { aspect-ratio: auto; }
-}
-
-/* 좁은 화면: 이름표를 작게, 잰 값은 가리킨 불빛에만 */
-@media (max-width: 560px) {
-  .sky__label { font-size: 0.7rem; padding: 2px 7px; }
-  .sky__label:not(.is-hot):not([data-state="run"]):not([data-state="fail"]) .sky__ms { display: none; }
 }
 
 @media (max-width: 420px) {

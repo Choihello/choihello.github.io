@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>최광범 포트폴리오 · Choihello</title>
-  <meta name="description" content="창업지원 일을 하며 만든 웹서비스와 도구, 공공데이터 공모전 출품작을 모았어요. 각 서비스의 응답 시간은 페이지에서 직접 다시 잴 수 있어요.">
+  <meta name="description" content="창업지원 일을 하며 만든 웹서비스와 도구, 공공데이터 공모전 출품작을 모았어요.">
   <meta name="theme-color" content="#131129">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ko_KR">
@@ -23,11 +23,9 @@
   <!-- 제목 글꼴(Hahmlet)은 제목에 쓴 글자만 잘라 직접 둔다. 제목을 고치면 scripts/subset-fonts.py를 다시 돌린다. -->
   <link rel="preload" href="assets/fonts/hahmlet-800.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/hahmlet-700.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="modulepreload" href="assets/vendor/three-sky.min.js">
-  <!-- styles.css·main.js·sky.js를 고치면 ?v= 뒤 값을 바꿔야 브라우저가 예전 파일을 쓰지 않아요. -->
-  <link rel="stylesheet" href="styles.css?v=20261110-2">
-  <script src="main.js?v=20261110-2" defer></script>
-  <script src="sky.js?v=20261110-2" type="module"></script>
+  <!-- styles.css·main.js를 고치면 ?v= 뒤 값을 바꿔야 브라우저가 예전 파일을 쓰지 않아요. -->
+  <link rel="stylesheet" href="styles.css?v=20261115-2">
+  <script src="main.js?v=20261115-2" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">본문으로 건너뛰기</a>
@@ -50,62 +48,100 @@
   </header>
 
   <main id="main">
-    <!-- 첫 화면: 밤하늘. 아래 끝에서 본문(낮)이 지평선처럼 올라온다 -->
+    <!-- 첫 화면: 밤하늘. 작품 화면이 지평선 위로 다이얼처럼 둘러서고, 그 아래에서 본문(낮)이 올라온다 -->
     <section class="hero" id="top" aria-labelledby="hero-title">
-      <div class="wrap">
-        <div class="hero__top">
-          <div class="hero__copy">
-            <p class="eyebrow">서울 · 창업지원 실무와 도시 데이터</p>
-            <h1 class="hero__title" id="hero-title"><mark>근거</mark>를 보여 주는<br>도구를 만듭니다.</h1>
-            <p class="hero__lede">창업지원 일을 하면서 필요한 도구를 직접 만들어 왔어요. 주로 지원사업 공고와 법령, 서울 도시 데이터 같은 공공데이터를 다뤄요.</p>
-            <div class="hero__actions">
-              <a class="btn btn--solid" href="#services">서비스 보기</a>
-              <a class="btn btn--line" href="https://github.com/Choihello" target="_blank" rel="noopener noreferrer">GitHub<span class="ext" aria-hidden="true">↗</span><span class="sr-only">(새 창)</span></a>
-            </div>
-          </div>
-
-          <figure class="sky" id="sky" aria-hidden="true">
-            <div class="sky__stage" data-sky-stage></div>
-            <figcaption class="sky__cap">불빛이 높이 떠 있을수록 응답이 늦었던 곳이에요. 끌어서 돌려 볼 수 있어요.</figcaption>
-          </figure>
+      <div class="wrap hero__copy">
+        <p class="eyebrow">서울 · 창업지원 실무와 도시 데이터</p>
+        <h1 class="hero__title" id="hero-title"><mark>근거</mark>를 보여 주는<br>도구를 만듭니다.</h1>
+        <p class="hero__lede">창업지원 일을 하면서 필요한 도구를 직접 만들어 왔어요. 주로 지원사업 공고와 법령, 서울 도시 데이터 같은 공공데이터를 다뤄요.</p>
+        <div class="hero__actions">
+          <a class="btn btn--solid" href="#services">서비스 보기</a>
+          <a class="btn btn--line" href="https://github.com/Choihello" target="_blank" rel="noopener noreferrer">GitHub<span class="ext" aria-hidden="true">↗</span><span class="sr-only">(새 창)</span></a>
         </div>
-
-        <aside class="record" aria-labelledby="record-title">
-          <div class="record__head">
-            <h2 class="record__title" id="record-title">응답 기록</h2>
-            <p class="record__when" id="record-when">2026-11-08 07:12 KST</p>
-            <button class="record__btn" type="button" id="measure">지금 다시 재기</button>
-          </div>
-          <p class="record__note" id="record-summary" aria-live="polite">이 페이지를 만들 때 8곳 모두 응답했어요. 버튼을 누르면 지금 이 브라우저에서 다시 재요.</p>
-          <ol class="record__list">
-            <li class="ping" data-id="modu-startup" data-ms="22" data-card="p-modu" data-short="모두의 창업" data-url="https://modu-startup-kw.vercel.app/">
-              <span class="dot" aria-hidden="true"></span><span class="ping__name">모두의 창업</span><span class="ping__status js-status" data-state="ok">응답 22ms</span>
-            </li>
-            <li class="ping" data-id="founder-map" data-ms="52" data-card="p-founder-map" data-short="founder-map" data-url="https://founder-map-kr.vercel.app/">
-              <span class="dot" aria-hidden="true"></span><span class="ping__name">founder-map</span><span class="ping__status js-status" data-state="ok">응답 52ms</span>
-            </li>
-            <li class="ping" data-id="kw-startup-universe" data-ms="36" data-card="p-kw" data-short="KW Universe" data-url="https://kw-startup-universe.vercel.app/">
-              <span class="dot" aria-hidden="true"></span><span class="ping__name">KW Startup Universe</span><span class="ping__status js-status" data-state="ok">응답 36ms</span>
-            </li>
-            <li class="ping" data-id="mentoring-hub" data-ms="25" data-card="p-mh" data-short="멘토링 허브" data-url="https://choihello.github.io/mentoring-hub/">
-              <span class="dot" aria-hidden="true"></span><span class="ping__name">멘토링 허브</span><span class="ping__status js-status" data-state="ok">응답 25ms</span>
-            </li>
-            <li class="ping" data-id="seoul-daymap" data-ms="49" data-card="p-daymap" data-short="Seoul Daymap" data-url="https://seoul-daymap.vercel.app/">
-              <span class="dot" aria-hidden="true"></span><span class="ping__name">Seoul Daymap</span><span class="ping__status js-status" data-state="ok">응답 49ms</span>
-            </li>
-            <li class="ping" data-id="plan-lint" data-ms="121" data-card="p-plan-lint" data-short="plan-lint" data-url="https://plan-lint-web.fly.dev/">
-              <span class="dot" aria-hidden="true"></span><span class="ping__name">plan-lint</span><span class="ping__status js-status" data-state="ok">응답 121ms</span>
-            </li>
-            <li class="ping" data-id="synth-persona" data-ms="28" data-card="p-synth" data-short="synth-persona" data-url="https://synth-persona-app.vercel.app/">
-              <span class="dot" aria-hidden="true"></span><span class="ping__name">synth-persona</span><span class="ping__status js-status" data-state="ok">응답 28ms</span>
-            </li>
-            <li class="ping" data-id="startup-law-mcp" data-ms="122" data-card="p-law" data-short="startup-law-mcp" data-url="https://startup-law-mcp.fly.dev/mcp">
-              <span class="dot" aria-hidden="true"></span><span class="ping__name">startup-law-mcp</span><span class="ping__status js-status" data-state="ok">응답 122ms</span>
-            </li>
-          </ol>
-          <p class="record__fine">서버가 무엇이든 답하면 응답으로 쳐요. 한동안 쉬던 서버는 첫 응답에 몇 초가 걸리기도 해요.</p>
-        </aside>
       </div>
+
+      <!-- 다이얼: 끌거나 화살표로 돌려 가며 본다. 왼쪽부터 서비스(중요한 순서), 도구, 공모전 -->
+      <nav class="fan" id="fan" aria-label="작품 바로 가기">
+        <div class="fan__ctrl">
+          <button class="fan__btn" type="button" data-fan-step="-1" aria-label="이전 작품">←</button>
+          <p class="fan__hint">끌어서 돌려 보세요</p>
+          <button class="fan__btn" type="button" data-fan-step="1" aria-label="다음 작품">→</button>
+        </div>
+        <ul class="fan__list">
+          <li class="fan__item" style="--i: -2">
+            <a class="fan__link" href="#p-modu" draggable="false">
+              <img src="assets/shots/modu-startup-600.webp" width="600" height="375" alt="" decoding="async" draggable="false">
+              <span class="fan__name">모두의 창업</span>
+            </a>
+          </li>
+          <li class="fan__item" style="--i: -1">
+            <a class="fan__link" href="#p-founder-map" draggable="false">
+              <img src="assets/shots/founder-map-600.webp" width="600" height="375" alt="" decoding="async" draggable="false">
+              <span class="fan__name">founder-map</span>
+            </a>
+          </li>
+          <li class="fan__item" style="--i: 0">
+            <a class="fan__link" href="#p-kw" draggable="false">
+              <img src="assets/shots/kw-startup-universe-600.webp" width="600" height="375" alt="" decoding="async" draggable="false" fetchpriority="high">
+              <span class="fan__name">KW Startup Universe</span>
+            </a>
+          </li>
+          <li class="fan__item" style="--i: 1">
+            <a class="fan__link" href="#p-mh" draggable="false">
+              <img src="assets/shots/mentoring-hub-600.webp" width="600" height="375" alt="" decoding="async" draggable="false">
+              <span class="fan__name">멘토링 허브</span>
+            </a>
+          </li>
+          <li class="fan__item" style="--i: 2">
+            <a class="fan__link" href="#p-daymap" draggable="false">
+              <img src="assets/shots/seoul-daymap-600.webp" width="600" height="375" alt="" decoding="async" draggable="false">
+              <span class="fan__name">Seoul Daymap</span>
+            </a>
+          </li>
+          <li class="fan__item" style="--i: 3">
+            <a class="fan__link" href="#p-plan-lint" draggable="false">
+              <img src="assets/shots/plan-lint-600.webp" width="600" height="375" alt="" decoding="async" draggable="false">
+              <span class="fan__name">plan-lint</span>
+            </a>
+          </li>
+          <li class="fan__item" style="--i: 4">
+            <a class="fan__link" href="#p-synth" draggable="false">
+              <img src="assets/shots/synth-persona-600.webp" width="600" height="375" alt="" decoding="async" draggable="false">
+              <span class="fan__name">synth-persona</span>
+            </a>
+          </li>
+          <li class="fan__item" style="--i: 5">
+            <a class="fan__link" href="#p-gc" draggable="false">
+              <img src="assets/shots/grantcompass-600.webp" width="600" height="375" alt="" decoding="async" draggable="false">
+              <span class="fan__name">GrantCompass Korea</span>
+            </a>
+          </li>
+          <li class="fan__item" style="--i: 6">
+            <a class="fan__link" href="#p-wave" draggable="false">
+              <img src="assets/shots/subway-wave-600.webp" width="600" height="375" alt="" decoding="async" draggable="false">
+              <span class="fan__name">하차 파도 지도</span>
+            </a>
+          </li>
+          <li class="fan__item" style="--i: 7">
+            <a class="fan__link" href="#p-jeju" draggable="false">
+              <img src="assets/shots/jeju-forecast-600.webp" width="600" height="375" alt="" decoding="async" draggable="false">
+              <span class="fan__name">좌석이냐 가격이냐</span>
+            </a>
+          </li>
+          <li class="fan__item" style="--i: 8">
+            <a class="fan__link" href="#p-oda" draggable="false">
+              <img src="assets/shots/oda-atlas-600.webp" width="600" height="375" alt="" decoding="async" draggable="false">
+              <span class="fan__name">ODA Atlas</span>
+            </a>
+          </li>
+          <li class="fan__item" style="--i: 9">
+            <a class="fan__link" href="#p-steam" draggable="false">
+              <img src="assets/shots/steam-29s-600.webp" width="600" height="375" alt="" decoding="async" draggable="false">
+              <span class="fan__name">김이 서리면</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
       <div class="horizon" aria-hidden="true"></div>
     </section>
 
@@ -124,7 +160,6 @@
           <figure class="shot">
             <div class="shot__frame"><img src="assets/shots/modu-startup.webp" srcset="assets/shots/modu-startup-600.webp 600w, assets/shots/modu-startup.webp 1200w" sizes="(max-width: 1023px) 92vw, 700px" width="1200" height="750" alt="모두의 창업 로그인 화면. 파란 구슬 모양 마스코트 아래 ‘모두의 창업 — 광운대학교 모두의 창업 관리 플랫폼’과 Google 계정 로그인 버튼이 있다." loading="lazy" decoding="async"></div>
             <figcaption class="shot__cap">
-              <span class="chip js-status" data-for="modu-startup" data-state="ok">응답 22ms</span>
               <span class="meta">커밋 400 · 7월 시작 · 마지막 커밋 11월 3일</span>
             </figcaption>
           </figure>
@@ -152,7 +187,6 @@
           <figure class="shot">
             <div class="shot__frame"><img src="assets/shots/founder-map.webp" srcset="assets/shots/founder-map-600.webp 600w, assets/shots/founder-map.webp 1200w" sizes="(max-width: 1023px) 92vw, 700px" width="1200" height="750" alt="founder-map 화면. 왼쪽에 마감순 공고 목록, 오른쪽에 시도별 공고 수와 기관 수가 표시된 한국 지도가 있다." loading="lazy" decoding="async"></div>
             <figcaption class="shot__cap">
-              <span class="chip js-status" data-for="founder-map" data-state="ok">응답 52ms</span>
               <span class="meta">커밋 447 · 마지막 커밋 11월 7일</span>
             </figcaption>
           </figure>
@@ -180,7 +214,6 @@
           <figure class="shot">
             <div class="shot__frame"><img src="assets/shots/kw-startup-universe.webp" srcset="assets/shots/kw-startup-universe-600.webp 600w, assets/shots/kw-startup-universe.webp 1200w" sizes="(max-width: 1023px) 92vw, 700px" width="1200" height="750" alt="KW Startup Universe 화면. 보랏빛 우주에 떠 있는 작은 3D 행성 위에 창업지원 센터 이름표와 ‘모집 중’ 표시가 붙어 있다." loading="lazy" decoding="async"></div>
             <figcaption class="shot__cap">
-              <span class="chip js-status" data-for="kw-startup-universe" data-state="ok">응답 36ms</span>
               <span class="meta">커밋 72 · 9월 시작 · 마지막 작업 11월 3일</span>
             </figcaption>
           </figure>
@@ -208,7 +241,6 @@
           <figure class="shot">
             <div class="shot__frame"><img src="assets/shots/mentoring-hub.webp" srcset="assets/shots/mentoring-hub-600.webp 600w, assets/shots/mentoring-hub.webp 1200w" sizes="(max-width: 1023px) 92vw, 700px" width="1200" height="750" alt="멘토링 허브 로그인 화면. 초록 구슬 모양 마스코트 아래 ‘MentoringHub — 광운대학교 멘토링 관리 시스템’과 Google 계정 로그인 버튼이 있다." loading="lazy" decoding="async"></div>
             <figcaption class="shot__cap">
-              <span class="chip js-status" data-for="mentoring-hub" data-state="ok">응답 25ms</span>
               <span class="meta">커밋 126 · 3월 시작 · 마지막 커밋 9월 8일</span>
             </figcaption>
           </figure>
@@ -236,7 +268,6 @@
           <figure class="shot">
             <div class="shot__frame"><img src="assets/shots/seoul-daymap.webp" srcset="assets/shots/seoul-daymap-600.webp 600w, assets/shots/seoul-daymap.webp 1200w" sizes="(max-width: 1023px) 92vw, 700px" width="1200" height="750" alt="Seoul Daymap의 서울 별자리 일지 화면. 검은 밤하늘에 혼잡도에 따라 색이 다른 별들이 띠를 이루고, 아래에 ‘이태원을 둘러싼 9개의 별무리’라고 적혀 있다." loading="lazy" decoding="async"></div>
             <figcaption class="shot__cap">
-              <span class="chip js-status" data-for="seoul-daymap" data-state="ok">응답 49ms</span>
               <span class="meta">커밋 499 · 마지막 커밋 11월 2일</span>
             </figcaption>
           </figure>
@@ -266,7 +297,6 @@
             <figure class="shot">
               <div class="shot__frame"><img src="assets/shots/plan-lint.webp" srcset="assets/shots/plan-lint-600.webp 600w, assets/shots/plan-lint.webp 1200w" sizes="(max-width: 760px) 92vw, (max-width: 1023px) 46vw, 560px" width="1200" height="750" alt="plan-lint 화면. ‘제출 전에, 계획서의 빈틈을 먼저 점검하세요’라는 제목 아래 파일 올리기 영역과 AI 정밀 검사 스위치가 있다." loading="lazy" decoding="async"></div>
               <figcaption class="shot__cap">
-                <span class="chip js-status" data-for="plan-lint" data-state="ok">응답 121ms</span>
                 <span class="meta">마지막 커밋 8월 1일</span>
               </figcaption>
             </figure>
@@ -294,7 +324,6 @@
             <figure class="shot">
               <div class="shot__frame"><img src="assets/shots/synth-persona.webp" srcset="assets/shots/synth-persona-600.webp 600w, assets/shots/synth-persona.webp 1200w" sizes="(max-width: 760px) 92vw, (max-width: 1023px) 46vw, 560px" width="1200" height="750" alt="synth-persona 데모 화면. ‘진짜 고객을 만나기 전, 가짜 60명에게 먼저 물어보세요’라는 제목과 예시 리포트 카드 두 장이 있다." loading="lazy" decoding="async"></div>
               <figcaption class="shot__cap">
-                <span class="chip js-status" data-for="synth-persona" data-state="ok">응답 28ms</span>
                 <span class="meta">커밋 300 · 마지막 커밋 7월 27일</span>
               </figcaption>
             </figure>
@@ -357,7 +386,6 @@
                   <code class="connect__url" aria-labelledby="connect-label">https://startup-law-mcp.fly.dev/mcp</code>
                   <button class="connect__btn" type="button" data-copy="https://startup-law-mcp.fly.dev/mcp">주소 복사</button>
                 </div>
-                <p class="connect__status"><span class="chip chip--inline js-status" data-for="startup-law-mcp" data-state="ok">응답 122ms</span></p>
               </div>
               <p class="stack">Python · MCP · Fly.io</p>
               <div class="card__foot">
@@ -405,18 +433,18 @@
             <h2 class="section-head__title" id="contests-title">공모전 출품작</h2>
             <p class="section-head__count">4편</p>
           </div>
-          <p class="section-head__desc">공공데이터 공모전 세 편과 AI 영상 한 편이에요. 심사 중인 작품은 결과가 나오면 고쳐 적을게요.</p>
+          <p class="section-head__desc">공공데이터 공모전 세 편과 AI 영상 한 편이에요. 하차 파도 지도는 서울교통공사 공모전에서 최우수상(1등)을 받았어요.</p>
         </header>
 
         <article class="card card--feature" aria-labelledby="p-wave">
           <figure class="shot">
             <div class="shot__frame"><img src="assets/shots/subway-wave.webp" srcset="assets/shots/subway-wave-600.webp 600w, assets/shots/subway-wave.webp 1200w" sizes="(max-width: 1023px) 92vw, 700px" width="1200" height="750" alt="하차 파도 지도 시연 화면. 2026년 7월 20일 08:14 동대문역사문화공원 하행 승강장 3D 그림 위에 ‘큰 파도 경보 · 08:14 도착 412편성 예상 697명’이 뜨고, 왼쪽 시민 카드와 오른쪽 공사 보드가 같은 열차를 알린다." loading="lazy" decoding="async"></div>
             <figcaption class="shot__cap">
-              <span class="meta">2차 자료 제출 11월 7일 · 11월 11일 발표 심사</span>
+              <span class="meta">11월 11일 발표 심사 · 일반부 최우수상(1등, 공사상)</span>
             </figcaption>
           </figure>
           <div class="card__body">
-            <p class="card__kicker">서울교통공사 지하철 혼잡도·안전시설 데이터 활용 공모전 · 2차 심사 진출</p>
+            <p class="card__kicker">서울교통공사 지하철 혼잡도·안전시설 데이터 활용 공모전 · 최우수상(1등)</p>
             <h3 class="card__title" id="p-wave">하차 파도 지도</h3>
             <p class="card__text">열차가 서면 수백 명이 한꺼번에 계단으로 몰려요. 이 ‘하차 파도’를 칸별 혼잡도와 안전시설, 역사 도면으로 미리 계산해서, 열차가 들어오기 전에 어느 계단과 에스컬레이터가 붐빌지 시민과 역 직원에게 알려요.</p>
             <ul class="facts">
@@ -428,7 +456,7 @@
             <p class="stack">서울교통공사 개방 데이터 · 3D 승강장 시연 · 열차 하중 기반 예측</p>
             <div class="card__foot">
               <div class="links">
-                <span class="link link--muted">시연·발표 자료는 심사 뒤 공개 검토</span>
+                <span class="link link--muted">시연·발표 자료는 아직 공개 전</span>
               </div>
             </div>
           </div>
@@ -580,7 +608,7 @@
   <footer class="site-footer">
     <div class="wrap site-footer__inner">
       <p>© 2026 최광범 · Choihello</p>
-      <p>응답 시간과 숫자는 2026년 11월 8~9일에 확인한 값이에요.</p>
+      <p>숫자는 2026년 11월 8~9일에 확인한 값이에요.</p>
     </div>
   </footer>
 </body>

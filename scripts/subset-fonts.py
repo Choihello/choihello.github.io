@@ -33,7 +33,6 @@ LICENSE_URL = "https://github.com/google/fonts/raw/main/ofl/hahmlet/OFL.txt"
 # styles.css에서 제목 글꼴을 쓰는 곳이 바뀌면 여기도 맞춘다.
 WEIGHT_OF_CLASS = {
     "brand__name": 700,
-    "record__title": 700,
     "section-head__title": 700,
     "card__title": 700,
     "principle__title": 700,
