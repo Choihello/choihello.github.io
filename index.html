@@ -5,27 +5,23 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>최광범 포트폴리오 · Choihello</title>
   <meta name="description" content="창업지원 일을 하며 만든 웹서비스와 도구, 공공데이터 공모전 출품작을 모았어요.">
-  <meta name="theme-color" content="#131129">
+  <meta name="theme-color" content="#090b20">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ko_KR">
   <meta property="og:title" content="최광범 포트폴리오 · Choihello">
   <meta property="og:description" content="창업지원 일을 하며 만든 웹서비스와 도구, 공모전 출품작을 모았어요.">
   <meta property="og:url" content="https://choihello.github.io/">
-  <meta property="og:image" content="https://choihello.github.io/assets/og.jpg">
+  <meta property="og:image" content="https://choihello.github.io/assets/og.jpg?v=20261215">
+  <meta property="og:image:alt" content="서울의 야경을 배경으로 한 최광범의 포트폴리오. 근거를 보여 주는 도구를 만듭니다.">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="canonical" href="https://choihello.github.io/">
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+KR:wght@400;500;600&display=swap">
-  <!-- 제목 글꼴(Hahmlet)은 제목에 쓴 글자만 잘라 직접 둔다. 제목을 고치면 scripts/subset-fonts.py를 다시 돌린다. -->
-  <link rel="preload" href="assets/fonts/hahmlet-800.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="assets/fonts/hahmlet-700.woff2" as="font" type="font/woff2" crossorigin>
-  <!-- styles.css·main.js를 고치면 ?v= 뒤 값을 바꿔야 브라우저가 예전 파일을 쓰지 않아요. -->
-  <link rel="stylesheet" href="styles.css?v=20261115-2">
-  <script src="main.js?v=20261115-2" defer></script>
+  <link rel="icon" href="assets/favicon.svg?v=2" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/folio.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/seoul.webp" as="image">
+  <link rel="stylesheet" href="styles.css?v=20261215-1">
+  <script src="main.js?v=20261215-1" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">본문으로 건너뛰기</a>
@@ -33,123 +29,57 @@
   <header class="site-header">
     <div class="wrap site-header__inner">
       <a class="brand" href="#top" aria-label="최광범 포트폴리오 맨 위로">
-        <span class="brand__mark" aria-hidden="true"></span>
-        <span class="brand__name">최광범</span>
-        <span class="brand__handle">Choihello</span>
+        <img src="assets/favicon.svg?v=2" width="36" height="32" alt="">Choihello
       </a>
-      <nav class="site-nav" aria-label="섹션">
+      <button class="menu" type="button" aria-label="메뉴" aria-controls="navigation" aria-expanded="false" hidden>
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 8h18M3 16h18"/></svg>
+      </button>
+      <nav class="site-nav" id="navigation" aria-label="섹션">
         <a href="#services">서비스</a>
         <a href="#tools">도구</a>
         <a href="#contests">공모전</a>
         <a href="#how">일하는 방식</a>
-        <a href="#contact">연락</a>
+        <a href="#contact">연락하기 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
       </nav>
     </div>
   </header>
 
   <main id="main">
-    <!-- 첫 화면: 밤하늘. 작품 화면이 지평선 위로 다이얼처럼 둘러서고, 그 아래에서 본문(낮)이 올라온다 -->
     <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="sky" aria-hidden="true">
+        <i></i><i></i><i></i><i></i><i></i>
+      </div>
       <div class="wrap hero__copy">
-        <p class="eyebrow">서울 · 창업지원 실무와 도시 데이터</p>
-        <h1 class="hero__title" id="hero-title"><mark>근거</mark>를 보여 주는<br>도구를 만듭니다.</h1>
-        <p class="hero__lede">창업지원 일을 하면서 필요한 도구를 직접 만들어 왔어요. 주로 지원사업 공고와 법령, 서울 도시 데이터 같은 공공데이터를 다뤄요.</p>
+        <p class="location">
+          <svg aria-hidden="true" viewBox="0 0 16 18"><path fill="currentColor" fill-rule="evenodd" d="M5 0h6v2h2v2h2v6h-2v2h-2v2H9v3H7v-3H5v-2H3v-2H1V4h2V2h2zm1 5v4h4V5z"/></svg>
+          SEOUL, KR <time id="local-time"></time>
+        </p>
+        <h1 class="hero__title" id="hero-title"><mark>근거</mark>를 보여 주는<br>도구를 만듭니다<span>.</span></h1>
+        <p class="hero__lede">창업지원 실무자 <strong>최광범</strong>입니다.<br>지원사업 공고와 법령, 서울의 도시 데이터를 다룹니다.</p>
         <div class="hero__actions">
-          <a class="btn btn--solid" href="#services">서비스 보기</a>
-          <a class="btn btn--line" href="https://github.com/Choihello" target="_blank" rel="noopener noreferrer">GitHub<span class="ext" aria-hidden="true">↗</span><span class="sr-only">(새 창)</span></a>
+          <a class="btn btn--solid" href="#services">프로젝트 보기 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v18m-8-8 8 8 8-8"/></svg></a>
+          <a class="btn btn--line" href="https://github.com/Choihello" target="_blank" rel="noopener noreferrer">
+            <svg aria-hidden="true" viewBox="0 0 16 16" fill="currentColor" stroke="none"><path d="M8 0C3.58 0 0 3.58 0 8a8 8 0 0 0 5.47 7.59c.4.07.55-.17.55-.38l-.01-1.49c-2.23.48-2.7-1.07-2.7-1.07-.36-.93-.89-1.17-.89-1.17-.72-.49.06-.48.06-.48.8.06 1.22.83 1.22.83.7 1.22 1.87.87 2.33.67.07-.52.28-.87.51-1.07-1.78-.2-3.65-.89-3.65-3.95 0-.88.31-1.6.82-2.16-.08-.2-.35-1.02.08-2.12 0 0 .67-.22 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.28.82 2.16 0 3.07-1.87 3.74-3.66 3.94.29.25.54.73.54 1.48v2.31c0 .21.14.46.55.38A8 8 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+            GitHub<span class="sr-only">(새 창)</span>
+          </a>
         </div>
       </div>
-
-      <!-- 다이얼: 끌거나 화살표로 돌려 가며 본다. 왼쪽부터 서비스(중요한 순서), 도구, 공모전 -->
-      <nav class="fan" id="fan" aria-label="작품 바로 가기">
-        <div class="fan__ctrl">
-          <button class="fan__btn" type="button" data-fan-step="-1" aria-label="이전 작품">←</button>
-          <p class="fan__hint">끌어서 돌려 보세요</p>
-          <button class="fan__btn" type="button" data-fan-step="1" aria-label="다음 작품">→</button>
-        </div>
-        <ul class="fan__list">
-          <li class="fan__item" style="--i: -2">
-            <a class="fan__link" href="#p-modu" draggable="false">
-              <img src="assets/shots/modu-startup-600.webp" width="600" height="375" alt="" decoding="async" draggable="false">
-              <span class="fan__name">모두의 창업</span>
-            </a>
-          </li>
-          <li class="fan__item" style="--i: -1">
-            <a class="fan__link" href="#p-founder-map" draggable="false">
-              <img src="assets/shots/founder-map-600.webp" width="600" height="375" alt="" decoding="async" draggable="false">
-              <span class="fan__name">founder-map</span>
-            </a>
-          </li>
-          <li class="fan__item" style="--i: 0">
-            <a class="fan__link" href="#p-kw" draggable="false">
-              <img src="assets/shots/kw-startup-universe-600.webp" width="600" height="375" alt="" decoding="async" draggable="false" fetchpriority="high">
-              <span class="fan__name">KW Startup Universe</span>
-            </a>
-          </li>
-          <li class="fan__item" style="--i: 1">
-            <a class="fan__link" href="#p-mh" draggable="false">
-              <img src="assets/shots/mentoring-hub-600.webp" width="600" height="375" alt="" decoding="async" draggable="false">
-              <span class="fan__name">멘토링 허브</span>
-            </a>
-          </li>
-          <li class="fan__item" style="--i: 2">
-            <a class="fan__link" href="#p-daymap" draggable="false">
-              <img src="assets/shots/seoul-daymap-600.webp" width="600" height="375" alt="" decoding="async" draggable="false">
-              <span class="fan__name">Seoul Daymap</span>
-            </a>
-          </li>
-          <li class="fan__item" style="--i: 3">
-            <a class="fan__link" href="#p-plan-lint" draggable="false">
-              <img src="assets/shots/plan-lint-600.webp" width="600" height="375" alt="" decoding="async" draggable="false">
-              <span class="fan__name">plan-lint</span>
-            </a>
-          </li>
-          <li class="fan__item" style="--i: 4">
-            <a class="fan__link" href="#p-synth" draggable="false">
-              <img src="assets/shots/synth-persona-600.webp" width="600" height="375" alt="" decoding="async" draggable="false">
-              <span class="fan__name">synth-persona</span>
-            </a>
-          </li>
-          <li class="fan__item" style="--i: 5">
-            <a class="fan__link" href="#p-gc" draggable="false">
-              <img src="assets/shots/grantcompass-600.webp" width="600" height="375" alt="" decoding="async" draggable="false">
-              <span class="fan__name">GrantCompass Korea</span>
-            </a>
-          </li>
-          <li class="fan__item" style="--i: 6">
-            <a class="fan__link" href="#p-dalbit" draggable="false">
-              <img src="assets/shots/dalbit-ring-600.webp" width="600" height="375" alt="" decoding="async" draggable="false">
-              <span class="fan__name">달빛고리</span>
-            </a>
-          </li>
-          <li class="fan__item" style="--i: 7">
-            <a class="fan__link" href="#p-wave" draggable="false">
-              <img src="assets/shots/subway-wave-600.webp" width="600" height="375" alt="" decoding="async" draggable="false">
-              <span class="fan__name">하차 파도 지도</span>
-            </a>
-          </li>
-          <li class="fan__item" style="--i: 8">
-            <a class="fan__link" href="#p-jeju" draggable="false">
-              <img src="assets/shots/jeju-forecast-600.webp" width="600" height="375" alt="" decoding="async" draggable="false">
-              <span class="fan__name">좌석이냐 가격이냐</span>
-            </a>
-          </li>
-          <li class="fan__item" style="--i: 9">
-            <a class="fan__link" href="#p-oda" draggable="false">
-              <img src="assets/shots/oda-atlas-600.webp" width="600" height="375" alt="" decoding="async" draggable="false">
-              <span class="fan__name">ODA Atlas</span>
-            </a>
-          </li>
-          <li class="fan__item" style="--i: 10">
-            <a class="fan__link" href="#p-steam" draggable="false">
-              <img src="assets/shots/steam-29s-600.webp" width="600" height="375" alt="" decoding="async" draggable="false">
-              <span class="fan__name">김이 서리면</span>
-            </a>
-          </li>
-        </ul>
-      </nav>
-      <div class="horizon" aria-hidden="true"></div>
     </section>
+
+    <nav class="gallery wrap" id="projects" aria-labelledby="projects-title" hidden>
+      <div class="gallery__head">
+        <h2 id="projects-title">
+          <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M8 3h2v5h2v2h2v1h3v2h-3v1h-2v2h-2v5H8v-5H6v-2H4v-1H1v-2h3v-1h2V8h2zM18 0h2v3h3v2h-3v3h-2V5h-3V3h3zm1 16h2v2h2v2h-2v2h-2v-2h-2v-2h2z"/></svg>
+          프로젝트 둘러보기
+        </h2>
+        <div class="gallery__controls">
+          <span class="counter" aria-live="polite" aria-atomic="true"></span>
+          <button type="button" aria-label="이전 작품" data-step="-1"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 12H4m7 7-7-7 7-7"/></svg></button>
+          <button type="button" aria-label="다음 작품" data-step="1"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
+        </div>
+      </div>
+      <ul class="gallery__list"></ul>
+    </nav>
 
     <!-- 서비스 -->
     <section class="section" id="services" aria-labelledby="services-title">
@@ -625,7 +555,6 @@
 
     <!-- 연락: 다시 밤하늘 -->
     <section class="outro" id="contact" aria-labelledby="contact-title">
-      <div class="horizon horizon--down" aria-hidden="true"></div>
       <div class="wrap contact">
         <h2 class="contact__title" id="contact-title">같이 만들 일이 있다면</h2>
         <p class="contact__text">창업지원 업무에 쓸 도구나 공공데이터 서비스 이야기라면 Threads로 메시지 주세요.</p>
@@ -643,5 +572,15 @@
       <p>숫자는 2026년 11월 8~9일에 확인한 값이에요.</p>
     </div>
   </footer>
+  <dialog class="preview" aria-labelledby="preview-title">
+    <form method="dialog">
+      <h2 id="preview-title"></h2>
+      <button type="submit" aria-label="닫기" autofocus><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></svg></button>
+    </form>
+    <div class="preview__image">
+      <button type="button" aria-pressed="false" aria-label="원본 크기로 보기"><img alt=""></button>
+    </div>
+  </dialog>
+  <a class="to-top" href="#top" aria-label="맨 위로" hidden><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 21V3m-8 8 8-8 8 8"/></svg></a>
 </body>
 </html>
