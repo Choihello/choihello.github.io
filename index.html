@@ -5,23 +5,25 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>최광범 포트폴리오 · Choihello</title>
   <meta name="description" content="창업지원 일을 하며 만든 웹서비스와 도구, 공공데이터 공모전 출품작을 모았어요.">
-  <meta name="theme-color" content="#f8f9fc">
+  <meta name="theme-color" content="#090910">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ko_KR">
   <meta property="og:title" content="최광범 포트폴리오 · Choihello">
   <meta property="og:description" content="창업지원 일을 하며 만든 웹서비스와 도구, 공모전 출품작을 모았어요.">
   <meta property="og:url" content="https://choihello.github.io/">
-  <meta property="og:image" content="https://choihello.github.io/assets/og.jpg?v=20261215-2">
-  <meta property="og:image:alt" content="최광범의 포트폴리오와 광운대학교 창업 인프라를 한눈에 볼 수 있는 3D 지도 KW Startup Universe.">
+  <meta property="og:image" content="https://choihello.github.io/assets/og.jpg?v=20261215-3">
+  <meta property="og:image:alt" content="최광범의 포트폴리오. 창업지원 웹서비스와 공공데이터 프로젝트 14개를 공통 기술과 주제로 연결한 지도.">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="canonical" href="https://choihello.github.io/">
-  <link rel="icon" href="assets/favicon.svg?v=3" type="image/svg+xml">
+  <link rel="icon" href="assets/favicon.svg?v=4" type="image/svg+xml">
   <link rel="preload" href="assets/fonts/folio.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/shots/kw-startup-universe.webp" as="image">
-  <link rel="stylesheet" href="styles.css?v=20261215-2">
-  <script src="main.js?v=20261215-2" defer></script>
+  <link rel="stylesheet" href="styles.css?v=20261215-3">
+  <link rel="stylesheet" href="explorer.css?v=20261215-3">
+  <script src="main.js?v=20261215-3" defer></script>
+  <script src="explorer.js?v=20261215-3" defer></script>
 </head>
 <body id="top">
   <a class="skip-link" href="#main">본문으로 건너뛰기</a>
@@ -29,7 +31,7 @@
   <header class="site-header">
     <div class="wrap site-header__inner">
       <a class="brand" href="#top" aria-label="최광범 포트폴리오 맨 위로">
-        <img src="assets/favicon.svg?v=3" width="35" height="35" alt="">Choihello
+        <img src="assets/favicon.svg?v=4" width="35" height="35" alt="">Choihello <span>최광범</span>
       </a>
       <button class="menu" type="button" aria-label="메뉴" aria-controls="navigation" aria-expanded="false" hidden>
         <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 8h18M3 16h18"/></svg>
@@ -38,6 +40,10 @@
         <a href="#services" data-projects>프로젝트</a>
         <a href="#stack" data-skills>기술 역량</a>
         <a href="#how">일하는 방식</a>
+        <a class="profile" aria-label="GitHub (새 창)" href="https://github.com/Choihello" target="_blank" rel="noopener noreferrer">
+              <svg aria-hidden="true" viewBox="0 0 16 16" fill="currentColor" stroke="none"><path d="M8 0C3.58 0 0 3.58 0 8a8 8 0 0 0 5.47 7.59c.4.07.55-.17.55-.38l-.01-1.49c-2.23.48-2.7-1.07-2.7-1.07-.36-.93-.89-1.17-.89-1.17-.72-.49.06-.48.06-.48.8.06 1.22.83 1.22.83.7 1.22 1.87.87 2.33.67.07-.52.28-.87.51-1.07-1.78-.2-3.65-.89-3.65-3.95 0-.88.31-1.6.82-2.16-.08-.2-.35-1.02.08-2.12 0 0 .67-.22 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.28.82 2.16 0 3.07-1.87 3.74-3.66 3.94.29.25.54.73.54 1.48v2.31c0 .21.14.46.55.38A8 8 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+
+            </a>
         <a href="#contact">연락하기 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
       </nav>
     </div>
@@ -45,44 +51,55 @@
 
   <main id="main">
     <section class="hero" aria-labelledby="hero-title">
-      <div class="wrap hero__layout">
-        <div class="hero__copy">
-          <p class="byline">최광범 <span></span> 창업지원 · 웹 개발</p>
-          <h1 class="hero__title" id="hero-title">창업 현장의 문제를<br><em>코드로</em> 풉니다.</h1>
-          <p class="hero__lede">지원사업을 찾는 지도부터 사업계획서를 검토하는 AI까지, <br>창업팀과 실무자가 쓰는 서비스를 직접 만들고 운영합니다.</p>
-          <div class="hero__actions">
-            <a class="btn btn--solid" href="#services" data-projects>프로젝트 보기 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v18m-8-8 8 8 8-8"/></svg></a>
-            <a class="btn btn--line" href="https://github.com/Choihello" target="_blank" rel="noopener noreferrer">
-              <svg aria-hidden="true" viewBox="0 0 16 16" fill="currentColor" stroke="none"><path d="M8 0C3.58 0 0 3.58 0 8a8 8 0 0 0 5.47 7.59c.4.07.55-.17.55-.38l-.01-1.49c-2.23.48-2.7-1.07-2.7-1.07-.36-.93-.89-1.17-.89-1.17-.72-.49.06-.48.06-.48.8.06 1.22.83 1.22.83.7 1.22 1.87.87 2.33.67.07-.52.28-.87.51-1.07-1.78-.2-3.65-.89-3.65-3.95 0-.88.31-1.6.82-2.16-.08-.2-.35-1.02.08-2.12 0 0 .67-.22 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.28.82 2.16 0 3.07-1.87 3.74-3.66 3.94.29.25.54.73.54 1.48v2.31c0 .21.14.46.55.38A8 8 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
-              GitHub<span class="sr-only">(새 창)</span>
-            </a>
+      <div class="fallback wrap">
+        <p>창업 현장의 문제를 코드로 풉니다.</p>
+        <p>창업지원 실무자 최광범입니다. 창업팀과 실무자가 쓰는 서비스를 직접 만들고 운영합니다.</p>
+        <a href="#services">프로젝트 보기 ↓</a>
+      </div>
+      <div class="explorer" hidden>
+        <div class="map-tools">
+          <button type="button" class="toggle-map" aria-pressed="false" aria-controls="overview">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="5" r="3"/><circle cx="5" cy="18" r="3"/><circle cx="19" cy="18" r="3"/><path d="M10.5 8 6 15m7.5-7 4.5 7M8 18h8"/></svg>
+            <span>전체 연결망</span>
+          </button>
+          <button class="retrace" type="button" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4 3 9l5 5M4 9h10a6 6 0 0 1 0 12h-3"/></svg><span></span></button>
+        </div>
+        <div class="overview" id="overview" hidden>
+          <h2>프로젝트 연결망</h2>
+          <p>14개 프로젝트가 공유하는 기술과 주제를 따라가 보세요.</p>
+          <div class="constellation"><svg class="edges" aria-hidden="true" fill="none" viewBox="0 0 1000 1000" preserveAspectRatio="none"></svg></div>
+          <p class="map-description" aria-live="polite"></p>
+        </div>
+        <div class="intro">
+          <div class="category-line"><span></span><b></b><i></i><output></output></div>
+          <div aria-live="polite" aria-atomic="true">
+            <h1 id="hero-title"><a class="feature-title" aria-haspopup="dialog"></a></h1>
+            <p class="feature-summary"></p>
           </div>
         </div>
-
-        <div class="showcase" role="region" aria-label="대표 서비스" aria-roledescription="슬라이드 쇼">
-          <a class="device" href="https://kw-startup-universe.vercel.app/" target="_blank" rel="noopener noreferrer" draggable="false">
-            <div class="display">
-              <img src="assets/shots/kw-startup-universe.webp" width="1200" height="750" alt="KW Startup Universe 열기 (새 창)" draggable="false" fetchpriority="high">
-            </div>
-            <div class="base"></div>
-          </a>
-          <div class="showcase__bar">
-            <div aria-live="polite" aria-atomic="true">
-              <a class="showcase__title" href="#p-kw"><span>KW Startup Universe</span>
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg>
-              </a>
-              <p class="showcase__stack">Three.js · JavaScript · GitHub Actions</p>
-            </div>
-            <div class="pager" hidden>
-              <button type="button" aria-label="이전 서비스" data-step="-1"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M15 5 8 12l7 7"/></svg></button>
-              <span class="counter"><b>01</b> / 03</span>
-              <button type="button" aria-label="다음 서비스" data-step="1"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button>
-            </div>
-          </div>
+        <div class="network">
+          <svg class="wires" aria-hidden="true" fill="none" xmlns="http://www.w3.org/2000/svg"></svg>
+          <div class="nodes"></div>
+          <div class="bridges"></div>
+        </div>
+        <div class="context">
+          <div class="feature-stack"></div>
+          <p class="connection-note"></p>
+        </div>
+        <div class="navigator">
+          <button type="button" class="step" data-step="-1" aria-label="이전 프로젝트">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12H3m8 8-8-8 8-8"/></svg>
+          </button>
+          <div class="strip" aria-label="전체 프로젝트 바로 가기" role="group"></div>
+          <button type="button" class="step" data-step="1" aria-label="다음 프로젝트">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18m-8-8 8 8-8 8"/></svg>
+          </button>
+        </div>
+        <div class="map-footer">
+          <a href="#projects" data-projects><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.2"/><rect x="14" y="3" width="7" height="7" rx="1.2"/><rect x="3" y="14" width="7" height="7" rx="1.2"/><rect x="14" y="14" width="7" height="7" rx="1.2"/></svg>전체 프로젝트</a>
         </div>
       </div>
     </section>
-
     <section class="skills" id="skills" aria-label="기술별 프로젝트" hidden>
       <div class="wrap skills__list">
         <button type="button" aria-pressed="false"><img src="assets/icons/typescript.svg" width="26" height="26" alt="">TypeScript</button>
@@ -547,7 +564,7 @@
           <div class="section-head__main">
             <h2 class="section-head__title" id="how-title">일하는 방식</h2>
           </div>
-          <p class="section-head__desc">서비스를 운영하며 직접 측정하고 개선한 사례입니다.</p>
+          <p class="section-head__desc">창업지원 실무자 최광범입니다. 창업팀과 실무자가 쓰는 서비스를 직접 만들고 운영하며, 개선한 결과를 수치로 확인합니다.</p>
         </header>
 
         <div class="principles">

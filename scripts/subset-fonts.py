@@ -33,6 +33,7 @@ def main():
     page = Text()
     page.feed((ROOT / 'index.html').read_text())
     page.chars.update((ROOT / 'main.js').read_text())
+    page.chars.update((ROOT / "explorer.js").read_text())
     if not ARCHIVE.exists():
         urllib.request.urlretrieve(URL, ARCHIVE)
     with tarfile.open(ARCHIVE) as package:

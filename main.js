@@ -31,56 +31,7 @@ for (const title of document.querySelectorAll(".card__title")) {
   });
 }
 
-const featured = ["p-kw", "p-founder-map", "p-plan-lint"];
-const stage = document.querySelector(".showcase");
-const device = stage.querySelector(".device");
-let current = 0;
-function showService(delta) {
-  current = (current + delta + featured.length) % featured.length;
-  const id = featured[current];
-  const project = projects.get(id);
-  const screen = device.querySelector("img");
-  screen.src = project.image.src;
-  screen.alt = project.title + " 열기 (새 창)";
-  device.href = project.url;
-  stage.querySelector(".showcase__title").href = "#" + id;
-  stage.querySelector(".showcase__title span").textContent = project.title;
-  stage.querySelector(".showcase__stack").textContent = project.stack
-    .filter(item => item !== "셀 셰이딩").slice(0, 3).join(" · ");
-  stage.querySelector(".counter b").textContent = String(current + 1).padStart(2, "0");
-}
-stage.querySelector(".pager").hidden = false;
-stage.querySelectorAll("[data-step]").forEach(button => {
-  button.addEventListener("click", () => showService(Number(button.dataset.step)));
-});
-stage.addEventListener("keydown", event => {
-  if (event.key !== "ArrowLeft" && event.key !== "ArrowRight") return;
-  event.preventDefault();
-  showService(event.key === "ArrowRight" ? 1 : -1);
-});
-let startX;
-let swiped = false;
-device.addEventListener("pointerdown", event => {
-  if (!event.isPrimary || event.button !== 0) return;
-  swiped = false;
-  startX = event.clientX;
-  device.setPointerCapture(event.pointerId);
-});
-device.addEventListener("pointercancel", () => { startX = undefined; });
-device.addEventListener("pointerup", event => {
-  if (startX === undefined) return;
-  const difference = event.clientX - startX;
-  startX = undefined;
-  if (Math.abs(difference) > 40) {
-    showService(difference < 0 ? 1 : -1);
-    swiped = true;
-  }
-});
-
-device.addEventListener("click", event => {
-  if (swiped && event.detail) event.preventDefault();
-});
-
+const stage = document.querySelector(".hero");
 const gallery = document.querySelector(".gallery");
 const list = gallery.querySelector(".gallery__list");
 const skills = document.querySelector(".skills");
@@ -91,7 +42,7 @@ const detail = document.querySelector(".detail");
 const summaries = {
   "p-founder-map": "지역과 창업 단계에 맞는 지원사업을 지도에서 찾습니다.",
   "p-plan-lint": "사업계획서의 누락 항목과 모순된 수치를 제출 전에 찾습니다.",
-  "p-kw": "광운대 연계 창업센터 7곳을 한 행성에서 탐색합니다.",
+  "p-kw": "광운대 창업지원센터 7곳과 모집 공고를 한눈에 보는 3D 행성 지도",
   "p-mh": "멘토링 예약과 일지 수합, 실적 집계를 한곳에서 처리합니다.",
   "p-modu": "창업 프로그램 참가 신청부터 멘토 매칭까지 관리합니다.",
   "p-daymap": "서울 121곳의 혼잡도와 12시간 예보를 보여 줍니다.",
@@ -197,7 +148,9 @@ function displayProject() {
     detail.append(project.article);
     detail.setAttribute("aria-labelledby", id);
     detail.querySelector("form span").textContent = gallery.querySelector('[data-filter="' + project.category + '"]').textContent;
-    detail.showModal();
+    if (!detail.open) detail.showModal();
+    else detail.querySelector("form button").focus({preventScroll:true});
+    detail.dispatchEvent(new CustomEvent("projectchange", {detail: id}));
     detail.scrollTop = 0;
   } else {
     if (detail.open) detail.close();
@@ -268,7 +221,7 @@ preview.addEventListener("click", event => {
 const topLink = document.querySelector(".to-top");
 new IntersectionObserver(([entry]) => {
   topLink.hidden = entry.isIntersecting;
-}).observe(document.querySelector(".hero"));
+}).observe(document.querySelector(".site-header"));
 
 // ── 연결 주소 복사 버튼 (startup-law-mcp 카드) ──
 document.querySelectorAll("[data-copy]").forEach((button) => {
