@@ -5,193 +5,268 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>최광범 포트폴리오 · Choihello</title>
   <meta name="description" content="창업지원 일을 하며 만든 웹서비스와 도구, 공공데이터 공모전 출품작을 모았어요.">
-  <meta name="theme-color" content="#090910">
+  <meta name="theme-color" content="#ffffff">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ko_KR">
   <meta property="og:title" content="최광범 포트폴리오 · Choihello">
   <meta property="og:description" content="창업지원 일을 하며 만든 웹서비스와 도구, 공모전 출품작을 모았어요.">
   <meta property="og:url" content="https://choihello.github.io/">
-  <meta property="og:image" content="https://choihello.github.io/assets/og.jpg?v=20261215-3">
-  <meta property="og:image:alt" content="최광범의 포트폴리오. 창업지원 웹서비스와 공공데이터 프로젝트 14개를 공통 기술과 주제로 연결한 지도.">
+  <meta property="og:image" content="https://choihello.github.io/assets/og.jpg?v=20261215-4">
+  <meta property="og:image:alt" content="최광범의 포트폴리오. 웹 서비스 개발, AI와 업무 자동화, 데이터 분석과 시각화, 정책과 콘텐츠 기획.">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="canonical" href="https://choihello.github.io/">
-  <link rel="icon" href="assets/favicon.svg?v=4" type="image/svg+xml">
+  <link rel="icon" href="assets/favicon.svg?v=5" type="image/svg+xml">
   <link rel="preload" href="assets/fonts/folio.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/shots/kw-startup-universe.webp" as="image">
-  <link rel="stylesheet" href="styles.css?v=20261215-3">
-  <link rel="stylesheet" href="explorer.css?v=20261215-3">
-  <script src="main.js?v=20261215-3" defer></script>
-  <script src="explorer.js?v=20261215-3" defer></script>
+  <link rel="stylesheet" href="styles.css?v=20261215-4">
+  <script src="main.js?v=20261215-4" defer></script>
 </head>
 <body id="top">
   <a class="skip-link" href="#main">본문으로 건너뛰기</a>
-
-  <header class="site-header">
-    <div class="wrap site-header__inner">
-      <a class="brand" href="#top" aria-label="최광범 포트폴리오 맨 위로">
-        <img src="assets/favicon.svg?v=4" width="35" height="35" alt="">Choihello <span>최광범</span>
-      </a>
-      <button class="menu" type="button" aria-label="메뉴" aria-controls="navigation" aria-expanded="false" hidden>
-        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 8h18M3 16h18"/></svg>
-      </button>
-      <nav class="site-nav" id="navigation" aria-label="섹션">
-        <a href="#services" data-projects>프로젝트</a>
-        <a href="#stack" data-skills>기술 역량</a>
-        <a href="#how">일하는 방식</a>
-        <a class="profile" aria-label="GitHub (새 창)" href="https://github.com/Choihello" target="_blank" rel="noopener noreferrer">
-              <svg aria-hidden="true" viewBox="0 0 16 16" fill="currentColor" stroke="none"><path d="M8 0C3.58 0 0 3.58 0 8a8 8 0 0 0 5.47 7.59c.4.07.55-.17.55-.38l-.01-1.49c-2.23.48-2.7-1.07-2.7-1.07-.36-.93-.89-1.17-.89-1.17-.72-.49.06-.48.06-.48.8.06 1.22.83 1.22.83.7 1.22 1.87.87 2.33.67.07-.52.28-.87.51-1.07-1.78-.2-3.65-.89-3.65-3.95 0-.88.31-1.6.82-2.16-.08-.2-.35-1.02.08-2.12 0 0 .67-.22 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.28.82 2.16 0 3.07-1.87 3.74-3.66 3.94.29.25.54.73.54 1.48v2.31c0 .21.14.46.55.38A8 8 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
-
-            </a>
-        <a href="#contact">연락하기 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+  <div class="layout">
+    <header class="profile">
+      <div class="identity">
+        <h1><a href="#top">최광범<img src="assets/favicon.svg" alt="" width="38" height="38"></a></h1>
+        <p>창업지원 실무자입니다.<br>창업팀과 담당자가 쓰는 웹 서비스를<br> 직접 개발하고 운영합니다.</p>
+      </div>
+      <div class="social" id="contact">
+        <a href="https://github.com/Choihello" target="_blank" rel="noopener noreferrer">GitHub<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+        <a href="https://www.threads.net/@choihellolab" target="_blank" rel="noopener noreferrer">Threads<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+      </div>
+      <nav aria-label="작업 분야">
+        <a href="#services" aria-current="location"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3z M3 9h18 M6 7h.1M9 7h.1 M10 12l-2 2 2 2m4-4 2 2-2 2"/></svg><span>웹 서비스 개발</span><b>웹 개발</b><small>04</small></a>
+        <a href="#tools"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v3m-2-3h4M5 7h14a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2ZM8 12v2m8-2v2m-6 3h4M1 12v3m22-3v3"/></svg><span>AI·업무 자동화</span><b>AI·자동화</b><small>04</small></a>
+        <a href="#data"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3v17h18M8 15v-4m5 4V6m5 9V9"/></svg><span>데이터 분석·시각화</span><b>데이터</b><small>03</small></a>
+        <a href="#contests"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 5l5 5M4 20l5-1L21 7a2 2 0 0 0 0-3l-1-1a2 2 0 0 0-3 0L5 15l-1 5ZM14 20h7"/></svg><span>정책·콘텐츠 기획</span><b>기획</b><small>03</small></a>
       </nav>
-    </div>
-  </header>
+      <aside aria-label="주요 수상">
+        <h2>주요 수상</h2>
+        <a href="#p-dalbit"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h10v7a5 5 0 0 1-10 0z M7 5H3v2a5 5 0 0 0 5 5m9-7h4v2a5 5 0 0 1-5 5m-4 3v5m-4 1h8"/></svg>서울시 <strong>대상</strong></a>
+        <a href="#p-wave"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h10v7a5 5 0 0 1-10 0z M7 5H3v2a5 5 0 0 0 5 5m9-7h4v2a5 5 0 0 1-5 5m-4 3v5m-4 1h8"/></svg>서울교통공사 <strong>최우수상</strong></a>
+      </aside>
+    </header>
 
-  <main id="main">
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="fallback wrap">
-        <p>창업 현장의 문제를 코드로 풉니다.</p>
-        <p>창업지원 실무자 최광범입니다. 창업팀과 실무자가 쓰는 서비스를 직접 만들고 운영합니다.</p>
-        <a href="#services">프로젝트 보기 ↓</a>
-      </div>
-      <div class="explorer" hidden>
-        <div class="map-tools">
-          <button type="button" class="toggle-map" aria-pressed="false" aria-controls="overview">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="5" r="3"/><circle cx="5" cy="18" r="3"/><circle cx="19" cy="18" r="3"/><path d="M10.5 8 6 15m7.5-7 4.5 7M8 18h8"/></svg>
-            <span>전체 연결망</span>
-          </button>
-          <button class="retrace" type="button" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4 3 9l5 5M4 9h10a6 6 0 0 1 0 12h-3"/></svg><span></span></button>
-        </div>
-        <div class="overview" id="overview" hidden>
-          <h2>프로젝트 연결망</h2>
-          <p>14개 프로젝트가 공유하는 기술과 주제를 따라가 보세요.</p>
-          <div class="constellation"><svg class="edges" aria-hidden="true" fill="none" viewBox="0 0 1000 1000" preserveAspectRatio="none"></svg></div>
-          <p class="map-description" aria-live="polite"></p>
-        </div>
-        <div class="intro">
-          <div class="category-line"><span></span><b></b><i></i><output></output></div>
-          <div aria-live="polite" aria-atomic="true">
-            <h1 id="hero-title"><a class="feature-title" aria-haspopup="dialog"></a></h1>
-            <p class="feature-summary"></p>
-          </div>
-        </div>
-        <div class="network">
-          <svg class="wires" aria-hidden="true" fill="none" xmlns="http://www.w3.org/2000/svg"></svg>
-          <div class="nodes"></div>
-          <div class="bridges"></div>
-        </div>
-        <div class="context">
-          <div class="feature-stack"></div>
-          <p class="connection-note"></p>
-        </div>
-        <div class="navigator">
-          <button type="button" class="step" data-step="-1" aria-label="이전 프로젝트">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12H3m8 8-8-8 8-8"/></svg>
-          </button>
-          <div class="strip" aria-label="전체 프로젝트 바로 가기" role="group"></div>
-          <button type="button" class="step" data-step="1" aria-label="다음 프로젝트">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18m-8-8 8 8-8 8"/></svg>
-          </button>
-        </div>
-        <div class="map-footer">
-          <a href="#projects" data-projects><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.2"/><rect x="14" y="3" width="7" height="7" rx="1.2"/><rect x="3" y="14" width="7" height="7" rx="1.2"/><rect x="14" y="14" width="7" height="7" rx="1.2"/></svg>전체 프로젝트</a>
-        </div>
-      </div>
-    </section>
-    <section class="skills" id="skills" aria-label="기술별 프로젝트" hidden>
-      <div class="wrap skills__list">
-        <button type="button" aria-pressed="false"><img src="assets/icons/typescript.svg" width="26" height="26" alt="">TypeScript</button>
-        <button type="button" aria-pressed="false"><img src="assets/icons/nextdotjs.svg" width="26" height="26" alt="">Next.js</button>
-        <button type="button" aria-pressed="false"><img src="assets/icons/python.svg" width="26" height="26" alt="">Python</button>
-        <button type="button" aria-pressed="false"><img src="assets/icons/fastapi.svg" width="26" height="26" alt="">FastAPI</button>
-        <button type="button" aria-pressed="false"><img src="assets/icons/supabase.svg" width="26" height="26" alt="">Supabase</button>
-        <button type="button" aria-pressed="false"><img src="assets/icons/threedotjs.svg" width="26" height="26" alt="">Three.js</button>
-        <button type="button" aria-pressed="false"><img src="assets/icons/githubactions.svg" width="26" height="26" alt="">GitHub Actions</button>
-      </div>
-    </section>
-
-    <section class="gallery wrap" id="projects" aria-labelledby="projects-title" hidden>
-      <div class="gallery__head">
-        <h2 id="projects-title">프로젝트<sup aria-live="polite"></sup></h2>
-        <div class="filters" role="group" aria-label="프로젝트 분류">
-          <button type="button" data-filter="all" aria-pressed="true">전체</button>
-          <button type="button" data-filter="services" aria-pressed="false">서비스</button>
-          <button type="button" data-filter="tools" aria-pressed="false">개발 도구</button>
-          <button type="button" data-filter="contests" aria-pressed="false">공모전</button>
-        </div>
-      </div>
-      <button class="clear-skill" type="button" hidden></button>
-      <ul class="gallery__list"></ul>
-    </section>
-
-    <!-- 서비스 -->
-    <section class="section" id="services" aria-labelledby="services-title">
-      <div class="wrap">
-        <header class="section-head">
-          <div class="section-head__main">
-            <h2 class="section-head__title" id="services-title">운영 중인 서비스</h2>
-            <p class="section-head__count">7곳</p>
-          </div>
-          <p class="section-head__desc">주소만 열면 가입 없이 써 볼 수 있어요. 모두의 창업과 멘토링 허브는 등록된 계정으로만 들어가요.</p>
-        </header>
-
-        <article class="card card--feature" aria-labelledby="p-modu">
-          <figure class="shot">
-            <div class="shot__frame"><img src="assets/shots/modu-startup.webp" srcset="assets/shots/modu-startup-600.webp 600w, assets/shots/modu-startup.webp 1200w" sizes="(max-width: 1023px) 92vw, 700px" width="1200" height="750" alt="모두의 창업 로그인 화면. 파란 구슬 모양 마스코트 아래 ‘모두의 창업 — 광운대학교 모두의 창업 관리 플랫폼’과 Google 계정 로그인 버튼이 있다." loading="lazy" decoding="async"></div>
-            <figcaption class="shot__cap">
-              <span class="meta">커밋 400 · 7월 시작 · 마지막 커밋 11월 3일</span>
-            </figcaption>
-          </figure>
-          <div class="card__body">
-            <p class="card__kicker">멘토링 운영 플랫폼 · 광운대학교 ‘모두의 창업’</p>
-            <h3 class="card__title" id="p-modu">모두의 창업</h3>
-            <p class="card__text">‘모두의 창업’ 프로그램 운영에 쓰는 플랫폼이에요. 기업은 참가 신청과 멘토링 예약을 하고, 멘토는 일지를 쓰고, 담당자는 매칭과 실적을 관리해요.</p>
-            <ul class="facts">
-              <li>사용성 테스트 11차 반영</li>
-              <li>교육 영상 10편 자동 녹화</li>
-              <li>멘토용·기업용 사용설명서</li>
-            </ul>
-            <p class="card__note">멘토링 허브를 바탕으로 만들고 참가 신청 단계를 더했어요. 일지 서식은 사용성 테스트에서 나온 불편을 하나씩 고쳐서, 지금은 제출할 때 틀린 칸으로 곧장 이동하고 칸을 고치면 오류 문구가 바로 사라져요.</p>
-            <p class="stack">JavaScript · Supabase (PostgreSQL · Auth · Realtime · Storage) · Vercel</p>
-            <div class="card__foot">
-              <div class="links">
-                <a class="link link--go" href="https://modu-startup-kw.vercel.app/" target="_blank" rel="noopener noreferrer">열어 보기<span class="ext" aria-hidden="true">↗</span><span class="sr-only">(새 창, 로그인 필요)</span></a>
-                <span class="link link--muted">소스 비공개</span>
-              </div>
+    <main id="main">
+      <div id="projects">
+        <section class="field" id="services" aria-labelledby="services-title">
+          <header>
+            <h2 id="services-title">웹 서비스 개발</h2>
+            <div class="views" role="group" aria-label="프로젝트 보기 방식" hidden>
+              <button type="button" aria-label="갤러리 보기" title="갤러리 보기" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg></button>
+              <button type="button" aria-label="목록 보기" title="목록 보기" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h3m4 0h11M3 12h3m4 0h11M3 19h3m4 0h11"/></svg></button>
             </div>
-          </div>
-        </article>
+          </header>
+          <ul class="entries">
+            <li>
+              <a class="entry" href="#p-kw">
+                <span class="art kw" aria-hidden="true"><img src="assets/shots/kw-startup-universe.webp" srcset="assets/shots/kw-startup-universe-600.webp 600w, assets/shots/kw-startup-universe.webp 1200w" sizes="(max-width: 620px) 130vw, 650px" alt="" loading="eager"></span>
+                <div class="copy">
+                  <h3>KW Startup Universe</h3>
+                  <p>광운대 창업지원센터 7곳을 3D 지도로 만들고, 각 센터의 모집 공고를 매일 수집하도록 자동화했습니다.</p>
+                  <div class="tech"><span><img src="assets/icons/threedotjs.svg" alt="" width="15" height="15">Three.js</span><span>JavaScript</span><span><img src="assets/icons/githubactions.svg" alt="" width="15" height="15">GitHub Actions</span></div>
+                </div>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg>
+              </a>
+            </li>
+            <li>
+              <a class="entry" href="#p-founder-map">
+                <span class="art founder-map" aria-hidden="true"><img src="assets/shots/founder-map.webp" srcset="assets/shots/founder-map-600.webp 600w, assets/shots/founder-map.webp 1200w" sizes="(max-width: 620px) 130vw, 650px" alt="" loading="eager"></span>
+                <div class="copy">
+                  <h3>founder-map</h3>
+                  <p>지역과 창업 단계별 공고 검색을 구현하고, 지원기관 355곳과 창업공간 350곳을 지도에 표시했습니다.</p>
+                  <div class="tech"><span><img src="assets/icons/nextdotjs.svg" alt="" width="15" height="15">Next.js</span><span><img src="assets/icons/typescript.svg" alt="" width="15" height="15">TypeScript</span><span>MapLibre</span><span><img src="assets/icons/python.svg" alt="" width="15" height="15">Python</span></div>
+                </div>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg>
+              </a>
+            </li>
+            <li>
+              <a class="entry" href="#p-modu">
+                <span class="art modu" aria-hidden="true"><img src="assets/shots/modu-startup.webp" srcset="assets/shots/modu-startup-600.webp 600w, assets/shots/modu-startup.webp 1200w" sizes="650px" alt="" loading="eager"></span>
+                <div class="copy">
+                  <h3>모두의 창업</h3>
+                  <p>신청·매칭·일지·실적 관리 기능을 개발하고 11차에 걸친 사용성 테스트 결과를 반영했습니다.</p>
+                  <div class="tech"><span>JavaScript</span><span><img src="assets/icons/supabase.svg" alt="" width="15" height="15">Supabase</span><span>Vercel</span></div>
+                </div>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg>
+              </a>
+            </li>
+            <li>
+              <a class="entry" href="#p-mh">
+                <span class="art mh" aria-hidden="true"><img src="assets/shots/mentoring-hub.webp" srcset="assets/shots/mentoring-hub-600.webp 600w, assets/shots/mentoring-hub.webp 1200w" sizes="650px" alt="" loading="eager"></span>
+                <div class="copy">
+                  <h3>멘토링 허브</h3>
+                  <p>멘토와 멘티가 직접 일정을 잡도록 예약 시스템을 만들고, 중복 예약을 차단했습니다.</p>
+                  <div class="tech"><span>JavaScript</span><span>PostgreSQL</span><span><img src="assets/icons/supabase.svg" alt="" width="15" height="15">Supabase</span></div>
+                </div>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg>
+              </a>
+            </li>
+          </ul>
+        </section>
 
-        <article class="card card--feature card--flip" aria-labelledby="p-founder-map">
-          <figure class="shot">
-            <div class="shot__frame"><img src="assets/shots/founder-map.webp" srcset="assets/shots/founder-map-600.webp 600w, assets/shots/founder-map.webp 1200w" sizes="(max-width: 1023px) 92vw, 700px" width="1200" height="750" alt="founder-map 화면. 왼쪽에 마감순 공고 목록, 오른쪽에 시도별 공고 수와 기관 수가 표시된 한국 지도가 있다." loading="lazy" decoding="async"></div>
-            <figcaption class="shot__cap">
-              <span class="meta">커밋 447 · 마지막 커밋 11월 7일</span>
-            </figcaption>
-          </figure>
-          <div class="card__body">
-            <p class="card__kicker">창업지원사업 지도</p>
-            <h3 class="card__title" id="p-founder-map">founder-map</h3>
-            <p class="card__text">지역, 창업 단계, 지원 분야를 고르면 지금 신청할 수 있거나 곧 열릴 지원사업만 지도에 남아요. 지원기관과 창업공간 위치도 같은 지도에 표시돼요.</p>
-            <ul class="facts">
-              <li>11월 7일 수집 공고 258건</li>
-              <li>K-Startup·기업마당 매일 수집</li>
-              <li>지원기관 355곳 · 창업공간 350곳</li>
-            </ul>
-            <p class="card__note">기관 위치는 핀으로, 지원 대상 지역은 색칠한 면으로 구분해 그렸어요.</p>
-            <p class="stack">Next.js 16 · TypeScript · MapLibre · Python 수집기</p>
-            <div class="card__foot">
-              <div class="links">
-                <a class="link link--go" href="https://founder-map-kr.vercel.app/" target="_blank" rel="noopener noreferrer">열어 보기<span class="ext" aria-hidden="true">↗</span><span class="sr-only">(새 창)</span></a>
-                <span class="link link--muted">소스 비공개</span>
-              </div>
-            </div>
-          </div>
-        </article>
+        <section class="field" id="tools" aria-labelledby="tools-title">
+          <header>
+            <h2 id="tools-title">AI·업무 자동화</h2>
+          </header>
+          <ul class="entries">
+            <li>
+              <a class="entry" href="#p-plan-lint">
+                <span class="art plan-lint" aria-hidden="true"><img src="assets/shots/plan-lint.webp" srcset="assets/shots/plan-lint-600.webp 600w, assets/shots/plan-lint.webp 1200w" sizes="(max-width: 620px) 96vw, 460px" alt="" loading="lazy"></span>
+                <div class="copy">
+                  <h3>plan-lint</h3>
+                  <p>규칙 검사와 LLM을 결합해 사업계획서의 누락 항목과 수치 오류를 찾습니다. AI 검사 비용은 건당 약 18원입니다.</p>
+                  <div class="tech"><span><img src="assets/icons/python.svg" alt="" width="15" height="15">Python</span><span><img src="assets/icons/fastapi.svg" alt="" width="15" height="15">FastAPI</span><span>LLM</span></div>
+                </div>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg>
+              </a>
+            </li>
+            <li>
+              <a class="entry" href="#p-law">
+                <span class="art law" aria-hidden="true"><span class="code"><b>search_law</b><b>get_article</b><b>verify_citation<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l4 4 10-10"/></svg></b></span></span>
+                <div class="copy">
+                  <h3>startup-law-mcp</h3>
+                  <p>창업 관련 법령 50개 문서의 조문 8,191개를 색인화해 AI가 인용한 조문의 존재 여부를 검증합니다.</p>
+                  <div class="tech"><span><img src="assets/icons/python.svg" alt="" width="15" height="15">Python</span><span>MCP</span><span>Fly.io</span></div>
+                </div>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg>
+              </a>
+            </li>
+            <li>
+              <a class="entry" href="#p-synth">
+                <span class="art synth" aria-hidden="true"><img src="assets/shots/synth-persona.webp" srcset="assets/shots/synth-persona-600.webp 600w, assets/shots/synth-persona.webp 1200w" sizes="(max-width: 620px) 96vw, 460px" alt="" loading="lazy"></span>
+                <div class="copy">
+                  <h3>synth-persona</h3>
+                  <p>통계청 인구 분포에 맞춰 가상 응답자 60명을 구성하고 설문 문항별로 의견이 갈리는 정도를 분석했습니다.</p>
+                  <div class="tech"><span><img src="assets/icons/typescript.svg" alt="" width="15" height="15">TypeScript</span><span>Claude API</span><span>IPF</span></div>
+                </div>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg>
+              </a>
+            </li>
+            <li>
+              <a class="entry" href="#p-gc">
+                <span class="art gc" aria-hidden="true"><img src="assets/shots/grantcompass.webp" srcset="assets/shots/grantcompass-600.webp 600w, assets/shots/grantcompass.webp 1200w" sizes="(max-width: 620px) 96vw, 460px" alt="" loading="lazy"></span>
+                <div class="copy">
+                  <h3>GrantCompass Korea</h3>
+                  <p>기업별로 지원사업을 추천하고, 판단 근거가 있는 공고문 페이지와 상담 이력을 함께 기록하도록 만들었습니다.</p>
+                  <div class="tech"><span><img src="assets/icons/python.svg" alt="" width="15" height="15">Python</span><span>SQLite</span><span>Alembic</span></div>
+                </div>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg>
+              </a>
+            </li>
+          </ul>
+        </section>
 
-        <article class="card card--feature" aria-labelledby="p-kw">
+        <section class="field" id="data" aria-labelledby="data-title">
+          <header>
+            <h2 id="data-title">데이터 분석·시각화</h2>
+          </header>
+          <ul class="entries">
+            <li>
+              <a class="entry" href="#p-wave">
+                <span class="art wave" aria-hidden="true"><img src="assets/shots/subway-wave.webp" srcset="assets/shots/subway-wave-600.webp 600w, assets/shots/subway-wave.webp 1200w" sizes="(max-width: 620px) 96vw, 460px" alt="" loading="lazy"></span>
+                <div class="copy">
+                  <h3>하차 파도 지도<span class="award"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h10v7a5 5 0 0 1-10 0z M7 5H3v2a5 5 0 0 0 5 5m9-7h4v2a5 5 0 0 1-5 5m-4 3v5m-4 1h8"/></svg>서울교통공사 최우수상</span></h3>
+                  <p>4호선 28개 역의 열차 하중과 역사 도면을 분석해 도착 전에 어느 계단이 붐빌지 예측했습니다.</p>
+                  <div class="comparison">
+                    <strong>열차당 평균 하차 인원 예측 오차</strong>
+                    <span>개선 전<i style="--ratio:1"></i><b>127명</b></span>
+                    <span>개선 후<i style="--ratio:calc(69 / 127)"></i><b>69명</b></span>
+                  </div>
+                  <div class="tech"><span>열차 하중 분석</span><span>혼잡도 예측</span><span>3D 시각화</span></div>
+                </div>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg>
+              </a>
+            </li>
+            <li>
+              <a class="entry" href="#p-daymap">
+                <span class="art daymap" aria-hidden="true"><img src="assets/shots/seoul-daymap.webp" srcset="assets/shots/seoul-daymap-600.webp 600w, assets/shots/seoul-daymap.webp 1200w" sizes="(max-width: 620px) 96vw, 460px" alt="" loading="lazy"></span>
+                <div class="copy">
+                  <h3>Seoul Daymap</h3>
+                  <p>서울 121개 구역의 혼잡도를 20분마다 수집합니다. 수집 방식을 바꿔 실행 시간을 단축했습니다.</p>
+                  <div class="comparison">
+                    <strong>데이터 수집기 실행 시간</strong>
+                    <span>개선 전<i style="--ratio:1"></i><b>138초</b></span>
+                    <span>개선 후<i style="--ratio:calc(30 / 138)"></i><b>30초</b></span>
+                  </div>
+                  <div class="tech"><span><img src="assets/icons/nextdotjs.svg" alt="" width="15" height="15">Next.js</span><span>Leaflet</span><span><img src="assets/icons/python.svg" alt="" width="15" height="15">Python</span><span>Cloudflare Workers</span></div>
+                </div>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg>
+              </a>
+            </li>
+            <li>
+              <a class="entry" href="#p-jeju">
+                <span class="art jeju" aria-hidden="true"><img src="assets/shots/jeju-forecast.webp" srcset="assets/shots/jeju-forecast-600.webp 600w, assets/shots/jeju-forecast.webp 1200w" sizes="(max-width: 620px) 96vw, 460px" alt="" loading="lazy"></span>
+                <div class="copy">
+                  <h3>좌석이냐 가격이냐</h3>
+                  <p>항공편 수와 가격이 제주 방문객 수에 미치는 영향을 분리해 분석했습니다. 10월 일별 예측 오차는 7.1%였습니다.</p>
+                  <div class="tech"><span><img src="assets/icons/python.svg" alt="" width="15" height="15">Python</span><span>pandas</span><span>statsmodels</span></div>
+                </div>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg>
+              </a>
+            </li>
+          </ul>
+        </section>
+
+        <section class="field" id="contests" aria-labelledby="contests-title">
+          <header>
+            <h2 id="contests-title">정책·콘텐츠 기획</h2>
+          </header>
+          <ul class="entries">
+            <li>
+              <a class="entry" href="#p-dalbit">
+                <span class="art dalbit" aria-hidden="true"><img src="assets/shots/dalbit-ring.webp" srcset="assets/shots/dalbit-ring-600.webp 600w, assets/shots/dalbit-ring.webp 1200w" sizes="(max-width: 620px) 96vw, 460px" alt="" loading="lazy"></span>
+                <div class="copy">
+                  <h3>달빛고리<span class="award"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h10v7a5 5 0 0 1-10 0z M7 5H3v2a5 5 0 0 0 5 5m9-7h4v2a5 5 0 0 1-5 5m-4 3v5m-4 1h8"/></svg>서울시 대상</span></h3>
+                  <p>홍대 레드로드의 쓰레기통 공백 구간과 61일간의 야간 인구를 분석해 가로등에 거는 시간제 쓰레기통을 제안했습니다.</p>
+                  <div class="tech"><span>공공데이터 8종</span><span>입지 분석</span><span>정책 제안</span></div>
+                </div>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg>
+              </a>
+            </li>
+            <li>
+              <a class="entry" href="#p-steam">
+                <span class="art steam" aria-hidden="true"><img src="assets/shots/steam-29s.webp" srcset="assets/shots/steam-29s-600.webp 600w, assets/shots/steam-29s.webp 1200w" sizes="(max-width: 620px) 96vw, 460px" alt="" loading="lazy"></span>
+                <div class="copy">
+                  <h3>김이 서리면</h3>
+                  <p>29초 AI 단편영화를 제작했습니다. 손끝을 프레임별로 추적해 유리창에 글씨가 쓰이는 순간을 맞췄습니다.</p>
+                  <div class="tech"><span>AI 영상 제작</span><span>동작 추적</span><span>ffmpeg</span></div>
+                </div>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg>
+              </a>
+            </li>
+            <li>
+              <a class="entry" href="#p-oda">
+                <span class="art oda" aria-hidden="true"><img src="assets/shots/oda-atlas.webp" srcset="assets/shots/oda-atlas-600.webp 600w, assets/shots/oda-atlas.webp 1200w" sizes="(max-width: 620px) 96vw, 460px" alt="" loading="lazy"></span>
+                <div class="copy">
+                  <h3>ODA Problem-Solution Atlas</h3>
+                  <p>외교부와 KOICA 데이터로 국가별 개발 과제를 찾고 한국 스타트업의 실증 기회를 비교하는 대시보드를 기획했습니다.</p>
+                  <div class="tech"><span>공공데이터 분석</span><span>서비스 기획</span><span>HTML</span></div>
+                </div>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg>
+              </a>
+            </li>
+          </ul>
+        </section>
+
+      </div>
+      <section id="how" aria-labelledby="how-title">
+        <h2 id="how-title">기술과 도구</h2>
+          <dl class="kit" id="stack">
+            <div class="kit__row"><dt>화면</dt><dd>TypeScript · JavaScript · Next.js · Three.js · MapLibre · Leaflet · pixi.js</dd></div>
+            <div class="kit__row"><dt>서버·데이터</dt><dd>Python · FastAPI · Supabase(PostgreSQL·RLS) · SQLite · pandas · statsmodels</dd></div>
+            <div class="kit__row"><dt>자동화·배포</dt><dd>GitHub Actions · Cloudflare Workers · Vercel · Fly.io</dd></div>
+            <div class="kit__row"><dt>AI</dt><dd>MCP 서버 · Claude·OpenAI API · LLM 평가 하네스</dd></div>
+            <div class="kit__row"><dt>공공데이터</dt><dd>서울 열린데이터광장 · K-Startup · 기업마당 · 국가법령정보센터 · KOSIS · 제주관광빅데이터플랫폼</dd></div>
+          </dl>
+      </section>
+      <footer>
+        <p>© 2026 최광범 · Choihello</p>
+        <p>서비스 수치는 2026년 11월 8~9일 기준입니다.</p>
+      </footer>
+      <div class="records">
+        <article id="p-kw" aria-labelledby="title-kw">
           <figure class="shot">
             <div class="shot__frame"><img src="assets/shots/kw-startup-universe.webp" srcset="assets/shots/kw-startup-universe-600.webp 600w, assets/shots/kw-startup-universe.webp 1200w" sizes="(max-width: 1023px) 92vw, 700px" width="1200" height="750" alt="KW Startup Universe 화면. 보랏빛 우주에 떠 있는 작은 3D 행성 위에 창업지원 센터 이름표와 ‘모집 중’ 표시가 붙어 있다." loading="lazy" decoding="async"></div>
             <figcaption class="shot__cap">
@@ -200,7 +275,7 @@
           </figure>
           <div class="card__body">
             <p class="card__kicker">광운대 창업 인프라 3D 지도</p>
-            <h3 class="card__title" id="p-kw">KW Startup Universe</h3>
+            <h3 class="card__title" id="title-kw">KW Startup Universe</h3>
             <p class="card__text">광운대학교와 연계된 창업지원 센터 7곳을 작은 3D 행성 위에 올렸어요. 서울이 밤이면 행성에도 밤이 오고, 실제로 비나 눈이 오면 행성에도 내려요. 모집 중인 센터에는 마감 D-day가 붙어요.</p>
             <ul class="facts">
               <li>센터 7곳 · 공고 매일 자동 수집</li>
@@ -218,7 +293,61 @@
           </div>
         </article>
 
-        <article class="card card--feature card--flip" aria-labelledby="p-mh">
+        <article id="p-founder-map" aria-labelledby="title-founder-map">
+          <figure class="shot">
+            <div class="shot__frame"><img src="assets/shots/founder-map.webp" srcset="assets/shots/founder-map-600.webp 600w, assets/shots/founder-map.webp 1200w" sizes="(max-width: 1023px) 92vw, 700px" width="1200" height="750" alt="founder-map 화면. 왼쪽에 마감순 공고 목록, 오른쪽에 시도별 공고 수와 기관 수가 표시된 한국 지도가 있다." loading="lazy" decoding="async"></div>
+            <figcaption class="shot__cap">
+              <span class="meta">커밋 447 · 마지막 커밋 11월 7일</span>
+            </figcaption>
+          </figure>
+          <div class="card__body">
+            <p class="card__kicker">창업지원사업 지도</p>
+            <h3 class="card__title" id="title-founder-map">founder-map</h3>
+            <p class="card__text">지역, 창업 단계, 지원 분야를 고르면 지금 신청할 수 있거나 곧 열릴 지원사업만 지도에 남아요. 지원기관과 창업공간 위치도 같은 지도에 표시돼요.</p>
+            <ul class="facts">
+              <li>11월 7일 수집 공고 258건</li>
+              <li>K-Startup·기업마당 매일 수집</li>
+              <li>지원기관 355곳 · 창업공간 350곳</li>
+            </ul>
+            <p class="card__note">기관 위치는 핀으로, 지원 대상 지역은 색칠한 면으로 구분해 그렸어요.</p>
+            <p class="stack">Next.js 16 · TypeScript · MapLibre · Python 수집기</p>
+            <div class="card__foot">
+              <div class="links">
+                <a class="link link--go" href="https://founder-map-kr.vercel.app/" target="_blank" rel="noopener noreferrer">열어 보기<span class="ext" aria-hidden="true">↗</span><span class="sr-only">(새 창)</span></a>
+                <span class="link link--muted">소스 비공개</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article id="p-modu" aria-labelledby="title-modu">
+          <figure class="shot">
+            <div class="shot__frame"><img src="assets/shots/modu-startup.webp" srcset="assets/shots/modu-startup-600.webp 600w, assets/shots/modu-startup.webp 1200w" sizes="(max-width: 1023px) 92vw, 700px" width="1200" height="750" alt="모두의 창업 로그인 화면. 파란 구슬 모양 마스코트 아래 ‘모두의 창업 — 광운대학교 모두의 창업 관리 플랫폼’과 Google 계정 로그인 버튼이 있다." loading="lazy" decoding="async"></div>
+            <figcaption class="shot__cap">
+              <span class="meta">커밋 400 · 7월 시작 · 마지막 커밋 11월 3일</span>
+            </figcaption>
+          </figure>
+          <div class="card__body">
+            <p class="card__kicker">멘토링 운영 플랫폼 · 광운대학교 ‘모두의 창업’</p>
+            <h3 class="card__title" id="title-modu">모두의 창업</h3>
+            <p class="card__text">‘모두의 창업’ 프로그램 운영에 쓰는 플랫폼이에요. 기업은 참가 신청과 멘토링 예약을 하고, 멘토는 일지를 쓰고, 담당자는 매칭과 실적을 관리해요.</p>
+            <ul class="facts">
+              <li>사용성 테스트 11차 반영</li>
+              <li>교육 영상 10편 자동 녹화</li>
+              <li>멘토용·기업용 사용설명서</li>
+            </ul>
+            <p class="card__note">멘토링 허브를 바탕으로 만들고 참가 신청 단계를 더했어요. 일지 서식은 사용성 테스트에서 나온 불편을 하나씩 고쳐서, 지금은 제출할 때 틀린 칸으로 곧장 이동하고 칸을 고치면 오류 문구가 바로 사라져요.</p>
+            <p class="stack">JavaScript · Supabase (PostgreSQL · Auth · Realtime · Storage) · Vercel</p>
+            <div class="card__foot">
+              <div class="links">
+                <a class="link link--go" href="https://modu-startup-kw.vercel.app/" target="_blank" rel="noopener noreferrer">열어 보기<span class="ext" aria-hidden="true">↗</span><span class="sr-only">(새 창, 로그인 필요)</span></a>
+                <span class="link link--muted">소스 비공개</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article id="p-mh" aria-labelledby="title-mh">
           <figure class="shot">
             <div class="shot__frame"><img src="assets/shots/mentoring-hub.webp" srcset="assets/shots/mentoring-hub-600.webp 600w, assets/shots/mentoring-hub.webp 1200w" sizes="(max-width: 1023px) 92vw, 700px" width="1200" height="750" alt="멘토링 허브 로그인 화면. 초록 구슬 모양 마스코트 아래 ‘MentoringHub — 광운대학교 멘토링 관리 시스템’과 Google 계정 로그인 버튼이 있다." loading="lazy" decoding="async"></div>
             <figcaption class="shot__cap">
@@ -227,7 +356,7 @@
           </figure>
           <div class="card__body">
             <p class="card__kicker">멘토링 관리 시스템 · 광운대학교 NCI창업패키지사업단</p>
-            <h3 class="card__title" id="p-mh">멘토링 허브</h3>
+            <h3 class="card__title" id="title-mh">멘토링 허브</h3>
             <p class="card__text">엑셀과 메일, 메신저로 나눠 하던 멘토링 일정 조율과 일지 수합, 실적 집계를 웹앱 하나로 옮겼어요. 멘토가 가능한 시간을 올리면 멘티가 직접 예약하고, 일지와 실적은 담당자 화면에 저절로 모여요.</p>
             <ul class="facts">
               <li>같은 시간 중복 예약 차단</li>
@@ -245,205 +374,122 @@
           </div>
         </article>
 
-        <article class="card card--feature" aria-labelledby="p-daymap">
+        <article id="p-plan-lint" aria-labelledby="title-plan-lint">
           <figure class="shot">
-            <div class="shot__frame"><img src="assets/shots/seoul-daymap.webp" srcset="assets/shots/seoul-daymap-600.webp 600w, assets/shots/seoul-daymap.webp 1200w" sizes="(max-width: 1023px) 92vw, 700px" width="1200" height="750" alt="Seoul Daymap의 서울 별자리 일지 화면. 검은 밤하늘에 혼잡도에 따라 색이 다른 별들이 띠를 이루고, 아래에 ‘이태원을 둘러싼 9개의 별무리’라고 적혀 있다." loading="lazy" decoding="async"></div>
+            <div class="shot__frame"><img src="assets/shots/plan-lint.webp" srcset="assets/shots/plan-lint-600.webp 600w, assets/shots/plan-lint.webp 1200w" sizes="(max-width: 760px) 92vw, (max-width: 1023px) 46vw, 560px" width="1200" height="750" alt="plan-lint 화면. ‘제출 전에, 계획서의 빈틈을 먼저 점검하세요’라는 제목 아래 파일 올리기 영역과 AI 정밀 검사 스위치가 있다." loading="lazy" decoding="async"></div>
             <figcaption class="shot__cap">
-              <span class="meta">커밋 499 · 마지막 커밋 11월 2일</span>
+              <span class="meta">마지막 커밋 8월 1일</span>
             </figcaption>
           </figure>
           <div class="card__body">
-            <p class="card__kicker">서울 121곳 실시간 혼잡도</p>
-            <h3 class="card__title" id="p-daymap">Seoul Daymap</h3>
-            <p class="card__text">서울 121개 구역의 현재 혼잡도와 12시간 예보, 주변 볼거리를 지도에서 함께 봐요. 밤이 되면 사람이 몰린 곳에 별이 뜨고, 그날 밤하늘은 ‘별자리 일지’로 남아요.</p>
+            <p class="card__kicker">사업계획서 사전 진단</p>
+            <h3 class="card__title" id="title-plan-lint">plan-lint</h3>
+            <p class="card__text">정부 창업지원사업 사업계획서를 내기 전에 올리면 빠진 항목, 분량 위반, 앞뒤가 안 맞는 수치, 근거 없는 주장을 해당 문장과 함께 알려 줘요.</p>
             <ul class="facts">
-              <li>20분마다 수집 · 하루 72회</li>
-              <li>한국어·영어·일본어·중국어</li>
-              <li>파생 데이터 공개</li>
+              <li>.hwpx · .pdf · .docx</li>
+              <li>올린 문서는 저장 안 함</li>
+              <li>AI 검사 1건 약 18원</li>
             </ul>
-            <p class="card__note">GitHub 예약 실행이 132번 중 24번만 돈다는 걸 확인하고, 수집기는 Cloudflare Worker가 깨우도록 바꿨어요. 원본 수집 데이터는 공개하지 않고, 가공한 데이터만 daymap-data 저장소로 내보내요.</p>
-            <p class="stack">Next.js · Leaflet · pixi.js · Python · GitHub Actions · Cloudflare Workers</p>
+            <p class="card__note">일부러 결함을 넣은 문서로 항목별 검출률과 오탐을 확인합니다. 비용을 관리하기 위해 AI 검사는 하루 50건으로 제한했습니다.</p>
+            <p class="stack">Python · FastAPI · 규칙 검사 + LLM · Fly.io</p>
             <div class="card__foot">
               <div class="links">
-                <a class="link link--go" href="https://seoul-daymap.vercel.app/ko" target="_blank" rel="noopener noreferrer">열어 보기<span class="ext" aria-hidden="true">↗</span><span class="sr-only">(새 창)</span></a>
-                <a class="link" href="https://github.com/Choihello/daymap-data" target="_blank" rel="noopener noreferrer">공개 데이터<span class="ext" aria-hidden="true">↗</span><span class="sr-only">(새 창)</span></a>
-                <span class="link link--muted">소스 비공개</span>
+                <a class="link link--go" href="https://plan-lint-web.fly.dev/" target="_blank" rel="noopener noreferrer">열어 보기<span class="ext" aria-hidden="true">↗</span><span class="sr-only">(새 창)</span></a>
+                <a class="link" href="https://github.com/Choihello/plan-lint-web" target="_blank" rel="noopener noreferrer">웹 코드<span class="ext" aria-hidden="true">↗</span><span class="sr-only">(새 창)</span></a>
+                <a class="link" href="https://github.com/Choihello/plan-lint" target="_blank" rel="noopener noreferrer">엔진 코드<span class="ext" aria-hidden="true">↗</span><span class="sr-only">(새 창)</span></a>
               </div>
             </div>
           </div>
         </article>
 
-        <div class="grid">
-          <article class="card" aria-labelledby="p-plan-lint">
-            <figure class="shot">
-              <div class="shot__frame"><img src="assets/shots/plan-lint.webp" srcset="assets/shots/plan-lint-600.webp 600w, assets/shots/plan-lint.webp 1200w" sizes="(max-width: 760px) 92vw, (max-width: 1023px) 46vw, 560px" width="1200" height="750" alt="plan-lint 화면. ‘제출 전에, 계획서의 빈틈을 먼저 점검하세요’라는 제목 아래 파일 올리기 영역과 AI 정밀 검사 스위치가 있다." loading="lazy" decoding="async"></div>
-              <figcaption class="shot__cap">
-                <span class="meta">마지막 커밋 8월 1일</span>
-              </figcaption>
-            </figure>
-            <div class="card__body">
-              <p class="card__kicker">사업계획서 사전 진단</p>
-              <h3 class="card__title" id="p-plan-lint">plan-lint</h3>
-              <p class="card__text">정부 창업지원사업 사업계획서를 내기 전에 올리면 빠진 항목, 분량 위반, 앞뒤가 안 맞는 수치, 근거 없는 주장을 해당 문장과 함께 알려 줘요.</p>
-              <ul class="facts">
-                <li>.hwpx · .pdf · .docx</li>
-                <li>올린 문서는 저장 안 함</li>
-                <li>AI 검사 1건 약 18원</li>
-              </ul>
-              <p class="stack">Python · FastAPI · 규칙 검사 + LLM · Fly.io</p>
-              <div class="card__foot">
-                <div class="links">
-                  <a class="link link--go" href="https://plan-lint-web.fly.dev/" target="_blank" rel="noopener noreferrer">열어 보기<span class="ext" aria-hidden="true">↗</span><span class="sr-only">(새 창)</span></a>
-                  <a class="link" href="https://github.com/Choihello/plan-lint-web" target="_blank" rel="noopener noreferrer">웹 코드<span class="ext" aria-hidden="true">↗</span><span class="sr-only">(새 창)</span></a>
-                  <a class="link" href="https://github.com/Choihello/plan-lint" target="_blank" rel="noopener noreferrer">엔진 코드<span class="ext" aria-hidden="true">↗</span><span class="sr-only">(새 창)</span></a>
-                </div>
+        <article id="p-law" aria-labelledby="title-law">
+          <figure class="demo">
+            <p class="demo__q">카페 창업하는데 세액감면 받을 수 있어?</p>
+            <ol class="demo__calls" aria-label="AI 비서가 부르는 도구 순서">
+              <li><code>search_law</code></li>
+              <li><code>get_article</code></li>
+              <li><code>verify_citation</code></li>
+            </ol>
+            <p class="demo__a"><strong>조세특례제한법 제6조</strong>(창업중소기업 등에 대한 세액감면) 원문과 시행일(2026.01.01)을 근거로 답하고, 인용한 조문이 실제로 있는지 확인해요.</p>
+            <figcaption>저장소 README에 실린 사용 예</figcaption>
+          </figure>
+          <div class="card__body">
+            <p class="card__kicker">창업 법령 MCP 서버</p>
+            <h3 class="card__title" id="title-law">startup-law-mcp</h3>
+            <p class="card__text">Claude 같은 AI 비서에 주소 하나만 등록하면, 창업 관련 법령 조문과 K-Startup 공고 원문을 근거로 붙여 답해요. AI가 없는 조문을 인용하면 법령 색인과 대조해 걸러내요.</p>
+            <ul class="facts">
+              <li>법령 50개 문서 · 조문 8,191개</li>
+              <li>원격 도구 13개</li>
+              <li>국가법령정보센터 동기화</li>
+            </ul>
+            <div class="connect">
+              <p class="connect__label" id="connect-label">연결 주소</p>
+              <div class="connect__row">
+                <code class="connect__url" aria-labelledby="connect-label">https://startup-law-mcp.fly.dev/mcp</code>
+                <button class="connect__btn" type="button" data-copy="https://startup-law-mcp.fly.dev/mcp">주소 복사</button>
               </div>
             </div>
-          </article>
-
-          <article class="card" aria-labelledby="p-synth">
-            <figure class="shot">
-              <div class="shot__frame"><img src="assets/shots/synth-persona.webp" srcset="assets/shots/synth-persona-600.webp 600w, assets/shots/synth-persona.webp 1200w" sizes="(max-width: 760px) 92vw, (max-width: 1023px) 46vw, 560px" width="1200" height="750" alt="synth-persona 데모 화면. ‘진짜 고객을 만나기 전, 가짜 60명에게 먼저 물어보세요’라는 제목과 예시 리포트 카드 두 장이 있다." loading="lazy" decoding="async"></div>
-              <figcaption class="shot__cap">
-                <span class="meta">커밋 300 · 마지막 커밋 7월 27일</span>
-              </figcaption>
-            </figure>
-            <div class="card__body">
-              <p class="card__kicker">가상 응답자로 시장 가설 미리 보기</p>
-              <h3 class="card__title" id="p-synth">synth-persona</h3>
-              <p class="card__text">통계청 인구 분포에 맞춘 가상 응답자 60명에게 먼저 물어보고, 의견이 갈리는 질문을 찾아요. 실제 설문 예산은 그 질문에 쓰면 돼요.</p>
-              <ul class="facts">
-                <li>KOSIS 2024 분포 · IPF</li>
-                <li>Wilson 90% 신뢰구간</li>
-              </ul>
-              <p class="stack">TypeScript · Node 24 · Claude API</p>
-              <div class="card__foot">
-                <div class="links">
-                  <a class="link link--go" href="https://synth-persona-app.vercel.app/" target="_blank" rel="noopener noreferrer">데모 열기<span class="ext" aria-hidden="true">↗</span><span class="sr-only">(새 창)</span></a>
-                  <a class="link" href="https://github.com/Choihello/synth-persona" target="_blank" rel="noopener noreferrer">코드<span class="ext" aria-hidden="true">↗</span><span class="sr-only">(새 창)</span></a>
-                </div>
+            <p class="stack">Python · MCP · Fly.io</p>
+            <div class="card__foot">
+              <div class="links">
+                <a class="link link--go" href="https://github.com/Choihello/startup-law-mcp" target="_blank" rel="noopener noreferrer">코드와 설치 방법<span class="ext" aria-hidden="true">↗</span><span class="sr-only">(새 창)</span></a>
               </div>
+              <p class="meta">커밋 127 · 마지막 커밋 11월 2일</p>
             </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- 도구 -->
-    <section class="section" id="tools" aria-labelledby="tools-title">
-      <div class="wrap">
-        <header class="section-head">
-          <div class="section-head__main">
-            <h2 class="section-head__title" id="tools-title">가져다 쓰는 도구</h2>
-            <p class="section-head__count">2개</p>
           </div>
-          <p class="section-head__desc">AI 비서에 주소를 등록하거나, 컴퓨터나 기관 서버에 설치해서 써요.</p>
-        </header>
+        </article>
 
-        <div class="grid">
-          <article class="card" aria-labelledby="p-law">
-            <figure class="demo">
-              <p class="demo__q">카페 창업하는데 세액감면 받을 수 있어?</p>
-              <ol class="demo__calls" aria-label="AI 비서가 부르는 도구 순서">
-                <li><code>search_law</code></li>
-                <li><code>get_article</code></li>
-                <li><code>verify_citation</code></li>
-              </ol>
-              <p class="demo__a"><strong>조세특례제한법 제6조</strong>(창업중소기업 등에 대한 세액감면) 원문과 시행일(2026.01.01)을 근거로 답하고, 인용한 조문이 실제로 있는지 확인해요.</p>
-              <figcaption>저장소 README에 실린 사용 예</figcaption>
-            </figure>
-            <div class="card__body">
-              <p class="card__kicker">창업 법령 MCP 서버</p>
-              <h3 class="card__title" id="p-law">startup-law-mcp</h3>
-              <p class="card__text">Claude 같은 AI 비서에 주소 하나만 등록하면, 창업 관련 법령 조문과 K-Startup 공고 원문을 근거로 붙여 답해요. AI가 없는 조문을 인용하면 법령 색인과 대조해 걸러내요.</p>
-              <ul class="facts">
-                <li>법령 50개 문서 · 조문 8,191개</li>
-                <li>원격 도구 13개</li>
-                <li>국가법령정보센터 동기화</li>
-              </ul>
-              <div class="connect">
-                <p class="connect__label" id="connect-label">연결 주소</p>
-                <div class="connect__row">
-                  <code class="connect__url" aria-labelledby="connect-label">https://startup-law-mcp.fly.dev/mcp</code>
-                  <button class="connect__btn" type="button" data-copy="https://startup-law-mcp.fly.dev/mcp">주소 복사</button>
-                </div>
-              </div>
-              <p class="stack">Python · MCP · Fly.io</p>
-              <div class="card__foot">
-                <div class="links">
-                  <a class="link link--go" href="https://github.com/Choihello/startup-law-mcp" target="_blank" rel="noopener noreferrer">코드와 설치 방법<span class="ext" aria-hidden="true">↗</span><span class="sr-only">(새 창)</span></a>
-                </div>
-                <p class="meta">커밋 127 · 마지막 커밋 11월 2일</p>
-              </div>
-            </div>
-          </article>
-
-          <article class="card" aria-labelledby="p-gc">
-            <figure class="shot">
-              <div class="shot__frame"><img src="assets/shots/grantcompass.webp" srcset="assets/shots/grantcompass-600.webp 600w, assets/shots/grantcompass.webp 1200w" sizes="(max-width: 760px) 92vw, (max-width: 1023px) 46vw, 560px" width="1200" height="750" alt="GrantCompass Korea의 기관 검토대장 화면. 합성기업 상담 기록에 상담 단계, 담당자, 자동·유효 종합 판정, 검토 상태가 표로 나온다." loading="lazy" decoding="async"></div>
-              <figcaption class="shot__cap">
-                <span class="meta">커밋 67 · 마지막 커밋 10월 5일 · 화면 속 데이터는 합성</span>
-              </figcaption>
-            </figure>
-            <div class="card__body">
-              <p class="card__kicker">근거를 남기는 지원사업 매칭</p>
-              <h3 class="card__title" id="p-gc">GrantCompass Korea</h3>
-              <p class="card__text">회사 정보를 넣으면 맞는 공공 지원사업을 찾아 주고, 그렇게 판단한 근거가 공고문 몇 쪽 어느 절에 있는지 남겨요. 기관 담당자가 결과를 검토하고 상담 기록을 남기는 화면도 따로 있어요.</p>
-              <ul class="facts">
-                <li>K-Startup·기업마당 동기화</li>
-                <li>근거 위치: 문서 해시·쪽·절</li>
-                <li>고칠 수 없는 감사 기록</li>
-              </ul>
-              <p class="stack">Python 3.12 · SQLite · Alembic · 서버 렌더링 웹</p>
-              <div class="card__foot">
-                <div class="links">
-                  <a class="link link--go" href="https://github.com/Choihello/grantcompass-korea" target="_blank" rel="noopener noreferrer">코드와 설치 방법<span class="ext" aria-hidden="true">↗</span><span class="sr-only">(새 창)</span></a>
-                </div>
-              </div>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- 공모전 -->
-    <section class="section" id="contests" aria-labelledby="contests-title">
-      <div class="wrap">
-        <header class="section-head">
-          <div class="section-head__main">
-            <h2 class="section-head__title" id="contests-title">공모전 출품작</h2>
-            <p class="section-head__count">5편</p>
-          </div>
-          <p class="section-head__desc">정책 아이디어 한 편, 공공데이터 공모전 세 편, AI 영상 한 편이에요. 달빛고리는 서울시 도심 쓰레기 처방전 공모에서 대상을, 하차 파도 지도는 서울교통공사 공모전에서 최우수상(1등)을 받았어요.</p>
-        </header>
-
-        <article class="card card--feature card--flip" aria-labelledby="p-dalbit">
+        <article id="p-synth" aria-labelledby="title-synth">
           <figure class="shot">
-            <div class="shot__frame"><img src="assets/shots/dalbit-ring.webp" srcset="assets/shots/dalbit-ring-600.webp 600w, assets/shots/dalbit-ring.webp 1200w" sizes="(max-width: 1023px) 92vw, 700px" width="1200" height="750" alt="달빛고리 제안서 표지 윗부분. ‘Rx 처방전’ 머리 아래 ‘달빛고리 — 바닥 대신 기둥에, 붐빌 때만 거는 투명 쓰레기통’ 제목과 언제·어디·무엇 상자(금 17시·토 15시~다음 날 05시, 홍대 레드로드 가로등 등 1차 22곳, 투명 봉투 두 장), 대상지·주 증상·진단 표가 있다. 오른쪽은 생성형 이미지 도구로 만든 밤거리 가로등 시안이다." loading="lazy" decoding="async"></div>
+            <div class="shot__frame"><img src="assets/shots/synth-persona.webp" srcset="assets/shots/synth-persona-600.webp 600w, assets/shots/synth-persona.webp 1200w" sizes="(max-width: 760px) 92vw, (max-width: 1023px) 46vw, 560px" width="1200" height="750" alt="synth-persona 데모 화면. ‘진짜 고객을 만나기 전, 가짜 60명에게 먼저 물어보세요’라는 제목과 예시 리포트 카드 두 장이 있다." loading="lazy" decoding="async"></div>
             <figcaption class="shot__cap">
-              <span class="meta">12월 15일 발표 · 대상(1등)</span>
+              <span class="meta">커밋 300 · 마지막 커밋 7월 27일</span>
             </figcaption>
           </figure>
           <div class="card__body">
-            <p class="card__kicker">2026 서울시 도심 쓰레기 처방전 공모 · 대상</p>
-            <h3 class="card__title" id="p-dalbit">달빛고리</h3>
-            <p class="card__text">홍대 레드로드처럼 붐비는 거리는 쓰레기통 둘 자리를 구하기 어렵고, 사람이 가장 많은 밤에는 안전 때문에 통을 오히려 치워요. 그래서 이미 서 있는 가로등 기둥에 접이식 고리를 달고, 붐빌 때만 투명 봉투 두 장을 거는 시간제 쓰레기통을 제안했어요.</p>
+            <p class="card__kicker">가상 응답자로 시장 가설 미리 보기</p>
+            <h3 class="card__title" id="title-synth">synth-persona</h3>
+            <p class="card__text">통계청 인구 분포에 맞춘 가상 응답자 60명에게 먼저 물어보고, 의견이 갈리는 질문을 찾아요. 실제 설문 예산은 그 질문에 쓰면 돼요.</p>
             <ul class="facts">
-              <li>레드로드 1.5km · 컵·음료 업소 116곳, 쓰레기통 공백 최대 302m</li>
-              <li>카카오 로드뷰로 후보 29곳 기둥 판독 → 1차 22곳</li>
-              <li>여는 시간은 서울 실시간 도시데이터 61밤으로 정함</li>
+              <li>KOSIS 2024 분포 · IPF</li>
+              <li>Wilson 90% 신뢰구간</li>
             </ul>
-            <p class="card__note">현장에서 직접 잰 값은 아직 없어요. 그래서 고리를 만들기 전에 이동식 통으로 4주를 먼저 재 보고, 그걸로 충분하면 고리는 만들지 않는다는 판단 규칙을 넣었어요. 새벽 2~5시 순회와 신고 대응을 누가 맡을지는 마포구와 정할 몫으로 남겼어요.</p>
-            <p class="stack">공개 데이터 8종 · 거리 단면 분석 · 17쪽 제안서</p>
+            <p class="stack">TypeScript · Node 24 · Claude API</p>
             <div class="card__foot">
               <div class="links">
-                <span class="link link--muted">제안서 비공개</span>
+                <a class="link link--go" href="https://synth-persona-app.vercel.app/" target="_blank" rel="noopener noreferrer">데모 열기<span class="ext" aria-hidden="true">↗</span><span class="sr-only">(새 창)</span></a>
+                <a class="link" href="https://github.com/Choihello/synth-persona" target="_blank" rel="noopener noreferrer">코드<span class="ext" aria-hidden="true">↗</span><span class="sr-only">(새 창)</span></a>
               </div>
             </div>
           </div>
         </article>
 
-        <article class="card card--feature" aria-labelledby="p-wave">
+        <article id="p-gc" aria-labelledby="title-gc">
+          <figure class="shot">
+            <div class="shot__frame"><img src="assets/shots/grantcompass.webp" srcset="assets/shots/grantcompass-600.webp 600w, assets/shots/grantcompass.webp 1200w" sizes="(max-width: 760px) 92vw, (max-width: 1023px) 46vw, 560px" width="1200" height="750" alt="GrantCompass Korea의 기관 검토대장 화면. 합성기업 상담 기록에 상담 단계, 담당자, 자동·유효 종합 판정, 검토 상태가 표로 나온다." loading="lazy" decoding="async"></div>
+            <figcaption class="shot__cap">
+              <span class="meta">커밋 67 · 마지막 커밋 10월 5일 · 화면 속 데이터는 합성</span>
+            </figcaption>
+          </figure>
+          <div class="card__body">
+            <p class="card__kicker">근거를 남기는 지원사업 매칭</p>
+            <h3 class="card__title" id="title-gc">GrantCompass Korea</h3>
+            <p class="card__text">회사 정보를 넣으면 맞는 공공 지원사업을 찾아 주고, 그렇게 판단한 근거가 공고문 몇 쪽 어느 절에 있는지 남겨요. 기관 담당자가 결과를 검토하고 상담 기록을 남기는 화면도 따로 있어요.</p>
+            <ul class="facts">
+              <li>K-Startup·기업마당 동기화</li>
+              <li>근거 위치: 문서 해시·쪽·절</li>
+              <li>고칠 수 없는 감사 기록</li>
+            </ul>
+            <p class="stack">Python 3.12 · SQLite · Alembic · 서버 렌더링 웹</p>
+            <div class="card__foot">
+              <div class="links">
+                <a class="link link--go" href="https://github.com/Choihello/grantcompass-korea" target="_blank" rel="noopener noreferrer">코드와 설치 방법<span class="ext" aria-hidden="true">↗</span><span class="sr-only">(새 창)</span></a>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article id="p-wave" aria-labelledby="title-wave">
           <figure class="shot">
             <div class="shot__frame"><img src="assets/shots/subway-wave.webp" srcset="assets/shots/subway-wave-600.webp 600w, assets/shots/subway-wave.webp 1200w" sizes="(max-width: 1023px) 92vw, 700px" width="1200" height="750" alt="하차 파도 지도 시연 화면. 2026년 7월 20일 08:14 동대문역사문화공원 하행 승강장 3D 그림 위에 ‘큰 파도 경보 · 08:14 도착 412편성 예상 697명’이 뜨고, 왼쪽 시민 카드와 오른쪽 공사 보드가 같은 열차를 알린다." loading="lazy" decoding="async"></div>
             <figcaption class="shot__cap">
@@ -452,7 +498,7 @@
           </figure>
           <div class="card__body">
             <p class="card__kicker">서울교통공사 지하철 혼잡도·안전시설 데이터 활용 공모전 · 최우수상(1등)</p>
-            <h3 class="card__title" id="p-wave">하차 파도 지도</h3>
+            <h3 class="card__title" id="title-wave">하차 파도 지도</h3>
             <p class="card__text">열차가 서면 수백 명이 한꺼번에 계단으로 몰려요. 이 ‘하차 파도’를 칸별 혼잡도와 안전시설, 역사 도면으로 미리 계산해서, 열차가 들어오기 전에 어느 계단과 에스컬레이터가 붐빌지 시민과 역 직원에게 알려요.</p>
             <ul class="facts">
               <li>4호선 28개 역 · 공개 데이터 61일치</li>
@@ -469,10 +515,38 @@
           </div>
         </article>
 
-        <article class="card card--study" aria-labelledby="p-jeju">
+        <article id="p-daymap" aria-labelledby="title-daymap">
+          <figure class="shot">
+            <div class="shot__frame"><img src="assets/shots/seoul-daymap.webp" srcset="assets/shots/seoul-daymap-600.webp 600w, assets/shots/seoul-daymap.webp 1200w" sizes="(max-width: 1023px) 92vw, 700px" width="1200" height="750" alt="Seoul Daymap의 서울 별자리 일지 화면. 검은 밤하늘에 혼잡도에 따라 색이 다른 별들이 띠를 이루고, 아래에 ‘이태원을 둘러싼 9개의 별무리’라고 적혀 있다." loading="lazy" decoding="async"></div>
+            <figcaption class="shot__cap">
+              <span class="meta">커밋 499 · 마지막 커밋 11월 2일</span>
+            </figcaption>
+          </figure>
+          <div class="card__body">
+            <p class="card__kicker">서울 121곳 실시간 혼잡도</p>
+            <h3 class="card__title" id="title-daymap">Seoul Daymap</h3>
+            <p class="card__text">서울 121개 구역의 현재 혼잡도와 12시간 예보, 주변 볼거리를 지도에서 함께 봐요. 밤이 되면 사람이 몰린 곳에 별이 뜨고, 그날 밤하늘은 ‘별자리 일지’로 남아요.</p>
+            <ul class="facts">
+              <li>20분마다 수집 · 하루 72회</li>
+              <li>한국어·영어·일본어·중국어</li>
+              <li>파생 데이터 공개</li>
+            </ul>
+            <p class="card__note">GitHub 예약 실행이 132번 중 24번만 돈다는 걸 확인하고, 수집기는 Cloudflare Worker가 깨우도록 바꿨어요. 실행 시간도 2분 18초에서 30초로 줄였어요. 원본 수집 데이터는 공개하지 않고, 가공한 데이터만 daymap-data 저장소로 내보내요.</p>
+            <p class="stack">Next.js · Leaflet · pixi.js · Python · GitHub Actions · Cloudflare Workers</p>
+            <div class="card__foot">
+              <div class="links">
+                <a class="link link--go" href="https://seoul-daymap.vercel.app/ko" target="_blank" rel="noopener noreferrer">열어 보기<span class="ext" aria-hidden="true">↗</span><span class="sr-only">(새 창)</span></a>
+                <a class="link" href="https://github.com/Choihello/daymap-data" target="_blank" rel="noopener noreferrer">공개 데이터<span class="ext" aria-hidden="true">↗</span><span class="sr-only">(새 창)</span></a>
+                <span class="link link--muted">소스 비공개</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article id="p-jeju" aria-labelledby="title-jeju">
           <div class="card__body">
             <p class="card__kicker">2026 제주 관광 데이터 활용사례 공모전 · 데이터 분석</p>
-            <h3 class="card__title" id="p-jeju">좌석이냐 가격이냐</h3>
+            <h3 class="card__title" id="title-jeju">좌석이냐 가격이냐</h3>
             <p class="card__text">2026년 제주 내국인 관광객이 줄어든 게 항공 좌석이 모자라서인지 가격 때문인지, 제주관광빅데이터와 항공 통계로 따져 봤어요.</p>
             <dl class="findings">
               <div class="finding">
@@ -503,123 +577,93 @@
           </figure>
         </article>
 
-        <div class="grid">
-          <article class="card" aria-labelledby="p-oda">
-            <figure class="shot">
-              <div class="shot__frame"><img src="assets/shots/oda-atlas.webp" srcset="assets/shots/oda-atlas-600.webp 600w, assets/shots/oda-atlas.webp 1200w" sizes="(max-width: 760px) 92vw, (max-width: 1023px) 46vw, 560px" width="1200" height="750" alt="ODA Problem-Solution Atlas MVP 화면. ‘외교·ODA 문제 신호와 한국 창업역량을 연결하는 근거 대시보드’ 제목 아래 문제 신호 지도, 분야·국가 고르기, 그리고 문제 신호·국내 역량·협력 가능성·운영 리스크·데이터 품질을 따로 매긴 점수 카드가 있다." loading="lazy" decoding="async"></div>
-              <figcaption class="shot__cap">
-                <span class="meta">MVP 6월 27일</span>
-              </figcaption>
-            </figure>
-            <div class="card__body">
-              <p class="card__kicker">외교 공공데이터·AI 활용 경진대회 · 제품·서비스 부문</p>
-              <h3 class="card__title" id="p-oda">ODA Problem-Solution Atlas</h3>
-              <p class="card__text">외교부와 KOICA 공공데이터에서 나라별·분야별 개발협력 문제를 뽑아, 한국 스타트업이 실증(PoC)해 볼 만한 것과 연결해요.</p>
-              <ul class="facts">
-                <li>외교부·KOICA 데이터 4종 + 국내 보조 데이터</li>
-                <li>다섯 가지 지표를 나란히 표시</li>
-                <li>API 키 없이 도는 시드 데이터 MVP</li>
-              </ul>
-              <p class="stack">HTML 한 파일 MVP · 제품·서비스 기획서</p>
-              <div class="card__foot">
-                <div class="links">
-                  <span class="link link--muted">소스 비공개</span>
-                </div>
+        <article id="p-dalbit" aria-labelledby="title-dalbit">
+          <figure class="shot">
+            <div class="shot__frame"><img src="assets/shots/dalbit-ring.webp" srcset="assets/shots/dalbit-ring-600.webp 600w, assets/shots/dalbit-ring.webp 1200w" sizes="(max-width: 1023px) 92vw, 700px" width="1200" height="750" alt="달빛고리 제안서 표지 윗부분. ‘Rx 처방전’ 머리 아래 ‘달빛고리 — 바닥 대신 기둥에, 붐빌 때만 거는 투명 쓰레기통’ 제목과 언제·어디·무엇 상자(금 17시·토 15시~다음 날 05시, 홍대 레드로드 가로등 등 1차 22곳, 투명 봉투 두 장), 대상지·주 증상·진단 표가 있다. 오른쪽은 생성형 이미지 도구로 만든 밤거리 가로등 시안이다." loading="lazy" decoding="async"></div>
+            <figcaption class="shot__cap">
+              <span class="meta">12월 15일 발표 · 대상(1등)</span>
+            </figcaption>
+          </figure>
+          <div class="card__body">
+            <p class="card__kicker">2026 서울시 도심 쓰레기 처방전 공모 · 대상</p>
+            <h3 class="card__title" id="title-dalbit">달빛고리</h3>
+            <p class="card__text">홍대 레드로드처럼 붐비는 거리는 쓰레기통 둘 자리를 구하기 어렵고, 사람이 가장 많은 밤에는 안전 때문에 통을 오히려 치워요. 그래서 이미 서 있는 가로등 기둥에 접이식 고리를 달고, 붐빌 때만 투명 봉투 두 장을 거는 시간제 쓰레기통을 제안했어요.</p>
+            <ul class="facts">
+              <li>레드로드 1.5km · 컵·음료 업소 116곳, 쓰레기통 공백 최대 302m</li>
+              <li>카카오 로드뷰로 후보 29곳 기둥 판독 → 1차 22곳</li>
+              <li>여는 시간은 서울 실시간 도시데이터 61밤으로 정함</li>
+            </ul>
+            <p class="card__note">현장에서 직접 잰 값은 아직 없어요. 그래서 고리를 만들기 전에 이동식 통으로 4주를 먼저 재 보고, 그걸로 충분하면 고리는 만들지 않는다는 판단 규칙을 넣었어요. 새벽 2~5시 순회와 신고 대응을 누가 맡을지는 마포구와 정할 몫으로 남겼어요.</p>
+            <p class="stack">공개 데이터 8종 · 거리 단면 분석 · 17쪽 제안서</p>
+            <div class="card__foot">
+              <div class="links">
+                <span class="link link--muted">제안서 비공개</span>
               </div>
             </div>
-          </article>
+          </div>
+        </article>
 
-          <article class="card" aria-labelledby="p-steam">
-            <figure class="shot">
-              <div class="shot__frame"><img src="assets/shots/steam-29s.webp" srcset="assets/shots/steam-29s-600.webp 600w, assets/shots/steam-29s.webp 1200w" sizes="(max-width: 760px) 92vw, (max-width: 1023px) 46vw, 560px" width="1200" height="750" alt="김이 서리면의 한 장면. 김이 서린 편의점 유리창에 ‘당신도 수고했어요’, ‘덕분에 다 먹고 감’, ‘을지로는 새벽 2시도 환함’ 같은 손가락 글씨가 겹쳐 있다." loading="lazy" decoding="async"></div>
-              <figcaption class="shot__cap">
-                <span class="meta">최종본 11월 4일</span>
-              </figcaption>
-            </figure>
-            <div class="card__body">
-              <p class="card__kicker">제12회 서울 29초영화제 · 일반부 · AI 영상</p>
-              <h3 class="card__title" id="p-steam">김이 서리면</h3>
-              <p class="card__text">밤 11시, 을지로 골목 편의점 창가. 컵라면 김이 유리를 덮자 먼저 다녀간 사람들이 손가락으로 남긴 글씨가 떠올라요. 그는 다 먹고, 다음 손님에게 답장을 남겨요.</p>
-              <ul class="facts">
-                <li>본편 29초 · 전체 36초</li>
-                <li>이미지 Codex · 영상 Grok Imagine · 음악 Flow Music</li>
-                <li>손가락 끝을 프레임마다 추적해 글씨 획을 맞춤</li>
-              </ul>
-              <p class="stack">생성형 AI 영상 · ffmpeg 편집·믹스</p>
-              <div class="card__foot">
-                <div class="links">
-                  <span class="link link--muted">영상은 심사 뒤 공개</span>
-                </div>
+        <article id="p-steam" aria-labelledby="title-steam">
+          <figure class="shot">
+            <div class="shot__frame"><img src="assets/shots/steam-29s.webp" srcset="assets/shots/steam-29s-600.webp 600w, assets/shots/steam-29s.webp 1200w" sizes="(max-width: 760px) 92vw, (max-width: 1023px) 46vw, 560px" width="1200" height="750" alt="김이 서리면의 한 장면. 김이 서린 편의점 유리창에 ‘당신도 수고했어요’, ‘덕분에 다 먹고 감’, ‘을지로는 새벽 2시도 환함’ 같은 손가락 글씨가 겹쳐 있다." loading="lazy" decoding="async"></div>
+            <figcaption class="shot__cap">
+              <span class="meta">최종본 11월 4일</span>
+            </figcaption>
+          </figure>
+          <div class="card__body">
+            <p class="card__kicker">제12회 서울 29초영화제 · 일반부 · AI 영상</p>
+            <h3 class="card__title" id="title-steam">김이 서리면</h3>
+            <p class="card__text">밤 11시, 을지로 골목 편의점 창가. 컵라면 김이 유리를 덮자 먼저 다녀간 사람들이 손가락으로 남긴 글씨가 떠올라요. 그는 다 먹고, 다음 손님에게 답장을 남겨요.</p>
+            <ul class="facts">
+              <li>본편 29초 · 전체 36초</li>
+              <li>이미지 Codex · 영상 Grok Imagine · 음악 Flow Music</li>
+              <li>손가락 끝을 프레임마다 추적해 글씨 획을 맞춤</li>
+            </ul>
+            <p class="stack">생성형 AI 영상 · ffmpeg 편집·믹스</p>
+            <div class="card__foot">
+              <div class="links">
+                <span class="link link--muted">영상은 심사 뒤 공개</span>
               </div>
             </div>
-          </article>
-        </div>
+          </div>
+        </article>
+
+        <article id="p-oda" aria-labelledby="title-oda">
+          <figure class="shot">
+            <div class="shot__frame"><img src="assets/shots/oda-atlas.webp" srcset="assets/shots/oda-atlas-600.webp 600w, assets/shots/oda-atlas.webp 1200w" sizes="(max-width: 760px) 92vw, (max-width: 1023px) 46vw, 560px" width="1200" height="750" alt="ODA Problem-Solution Atlas MVP 화면. ‘외교·ODA 문제 신호와 한국 창업역량을 연결하는 근거 대시보드’ 제목 아래 문제 신호 지도, 분야·국가 고르기, 그리고 문제 신호·국내 역량·협력 가능성·운영 리스크·데이터 품질을 따로 매긴 점수 카드가 있다." loading="lazy" decoding="async"></div>
+            <figcaption class="shot__cap">
+              <span class="meta">MVP 6월 27일</span>
+            </figcaption>
+          </figure>
+          <div class="card__body">
+            <p class="card__kicker">외교 공공데이터·AI 활용 경진대회 · 제품·서비스 부문</p>
+            <h3 class="card__title" id="title-oda">ODA Problem-Solution Atlas</h3>
+            <p class="card__text">외교부와 KOICA 공공데이터에서 나라별·분야별 개발협력 문제를 뽑아, 한국 스타트업이 실증(PoC)해 볼 만한 것과 연결해요.</p>
+            <ul class="facts">
+              <li>외교부·KOICA 데이터 4종 + 국내 보조 데이터</li>
+              <li>다섯 가지 지표를 나란히 표시</li>
+              <li>API 키 없이 도는 시드 데이터 MVP</li>
+            </ul>
+            <p class="stack">HTML 한 파일 MVP · 제품·서비스 기획서</p>
+            <div class="card__foot">
+              <div class="links">
+                <span class="link link--muted">소스 비공개</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
       </div>
-    </section>
-
-    <!-- 일하는 방식 -->
-    <section class="section section--how" id="how" aria-labelledby="how-title">
-      <div class="wrap">
-        <header class="section-head">
-          <div class="section-head__main">
-            <h2 class="section-head__title" id="how-title">일하는 방식</h2>
-          </div>
-          <p class="section-head__desc">창업지원 실무자 최광범입니다. 창업팀과 실무자가 쓰는 서비스를 직접 만들고 운영하며, 개선한 결과를 수치로 확인합니다.</p>
-        </header>
-
-        <div class="principles">
-          <div class="principle">
-            <h3 class="principle__title">자동화가 잘 도는지 측정해요</h3>
-            <p class="principle__text">GitHub 예약 실행을 44시간 동안 재 보니 132번 중 24번만 돌았어요. 그래서 서울 데이터 수집기는 바깥 크론이 깨우도록 바꿨어요.</p>
-            <p class="principle__src"><a href="#p-daymap">Seoul Daymap ↗</a></p>
-          </div>
-          <div class="principle">
-            <h3 class="principle__title">AI가 지어낸 근거를 걸러요</h3>
-            <p class="principle__text">AI가 인용한 조문은 법령 색인과 대조해 실제로 있는지 확인해요. 사업계획서 진단기는 일부러 결함을 넣은 문서로 시험해서, 검사 항목마다 얼마나 잡고 얼마나 잘못 잡는지 재요.</p>
-            <p class="principle__src"><a href="#p-law">startup-law-mcp ↗</a> · <a href="#p-plan-lint">plan-lint ↗</a></p>
-          </div>
-          <div class="principle">
-            <h3 class="principle__title">비용 상한부터 정해요</h3>
-            <p class="principle__text">AI 검사는 한 건에 약 18원, 하루 50건으로 상한을 걸었어요. 수집기는 요금이 1분 단위로 붙어서 실행 시간을 2.3분에서 30초로 줄였어요.</p>
-            <p class="principle__src"><a href="#p-plan-lint">plan-lint ↗</a> · <a href="#p-daymap">Seoul Daymap ↗</a></p>
-          </div>
-        </div>
-
-        <div class="tools-used" id="stack">
-          <h3 class="tools-used__title">기술 역량</h3>
-          <dl class="kit">
-            <div class="kit__row"><dt>화면</dt><dd>TypeScript · JavaScript · Next.js · Three.js · MapLibre · Leaflet · pixi.js</dd></div>
-            <div class="kit__row"><dt>서버·데이터</dt><dd>Python · FastAPI · Supabase(PostgreSQL·RLS) · SQLite · pandas · statsmodels</dd></div>
-            <div class="kit__row"><dt>자동화·배포</dt><dd>GitHub Actions · Cloudflare Workers · Vercel · Fly.io</dd></div>
-            <div class="kit__row"><dt>AI</dt><dd>MCP 서버 · Claude·OpenAI API · LLM 평가 하네스</dd></div>
-            <div class="kit__row"><dt>공공데이터</dt><dd>서울 열린데이터광장 · K-Startup · 기업마당 · 국가법령정보센터 · KOSIS · 제주관광빅데이터플랫폼</dd></div>
-          </dl>
-        </div>
-      </div>
-    </section>
-
-    <!-- 연락 -->
-    <section class="outro" id="contact" aria-labelledby="contact-title">
-      <div class="wrap contact">
-        <h2 class="contact__title" id="contact-title">같이 만들 일이 있다면</h2>
-        <p class="contact__text">창업지원 업무에 쓸 도구나 공공데이터 서비스 이야기라면 Threads로 메시지 주세요.</p>
-        <ul class="contact__links">
-          <li><a class="btn btn--solid" href="https://www.threads.net/@choihellolab" target="_blank" rel="noopener noreferrer">Threads @choihellolab<span class="ext" aria-hidden="true">↗</span><span class="sr-only">(새 창)</span></a></li>
-          <li><a class="btn btn--line" href="https://github.com/Choihello" target="_blank" rel="noopener noreferrer">GitHub @Choihello<span class="ext" aria-hidden="true">↗</span><span class="sr-only">(새 창)</span></a></li>
-        </ul>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="wrap site-footer__inner">
-      <p>© 2026 최광범 · Choihello</p>
-      <p>숫자는 2026년 11월 8~9일에 확인한 값이에요.</p>
-    </div>
-  </footer>
+    </main>
+  </div>
   <dialog class="detail">
     <form method="dialog">
       <span></span>
+      <div class="stepper">
+        <button type="button" aria-label="이전 프로젝트"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg></button>
+        <output></output>
+        <button type="button" aria-label="다음 프로젝트"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button>
+      </div>
       <button type="submit" aria-label="프로젝트 닫기" autofocus><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></svg></button>
     </form>
   </dialog>
