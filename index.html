@@ -5,39 +5,38 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>최광범 포트폴리오 · Choihello</title>
   <meta name="description" content="창업지원 일을 하며 만든 웹서비스와 도구, 공공데이터 공모전 출품작을 모았어요.">
-  <meta name="theme-color" content="#090b20">
+  <meta name="theme-color" content="#f8f9fc">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="ko_KR">
   <meta property="og:title" content="최광범 포트폴리오 · Choihello">
   <meta property="og:description" content="창업지원 일을 하며 만든 웹서비스와 도구, 공모전 출품작을 모았어요.">
   <meta property="og:url" content="https://choihello.github.io/">
-  <meta property="og:image" content="https://choihello.github.io/assets/og.jpg?v=20261215">
-  <meta property="og:image:alt" content="서울의 야경을 배경으로 한 최광범의 포트폴리오. 근거를 보여 주는 도구를 만듭니다.">
+  <meta property="og:image" content="https://choihello.github.io/assets/og.jpg?v=20261215-2">
+  <meta property="og:image:alt" content="최광범의 포트폴리오와 광운대학교 창업 인프라를 한눈에 볼 수 있는 3D 지도 KW Startup Universe.">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="canonical" href="https://choihello.github.io/">
-  <link rel="icon" href="assets/favicon.svg?v=2" type="image/svg+xml">
+  <link rel="icon" href="assets/favicon.svg?v=3" type="image/svg+xml">
   <link rel="preload" href="assets/fonts/folio.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="assets/seoul.webp" as="image">
-  <link rel="stylesheet" href="styles.css?v=20261215-1">
-  <script src="main.js?v=20261215-1" defer></script>
+  <link rel="preload" href="assets/shots/kw-startup-universe.webp" as="image">
+  <link rel="stylesheet" href="styles.css?v=20261215-2">
+  <script src="main.js?v=20261215-2" defer></script>
 </head>
-<body>
+<body id="top">
   <a class="skip-link" href="#main">본문으로 건너뛰기</a>
 
   <header class="site-header">
     <div class="wrap site-header__inner">
       <a class="brand" href="#top" aria-label="최광범 포트폴리오 맨 위로">
-        <img src="assets/favicon.svg?v=2" width="36" height="32" alt="">Choihello
+        <img src="assets/favicon.svg?v=3" width="35" height="35" alt="">Choihello
       </a>
       <button class="menu" type="button" aria-label="메뉴" aria-controls="navigation" aria-expanded="false" hidden>
         <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 8h18M3 16h18"/></svg>
       </button>
       <nav class="site-nav" id="navigation" aria-label="섹션">
-        <a href="#services">서비스</a>
-        <a href="#tools">도구</a>
-        <a href="#contests">공모전</a>
+        <a href="#services" data-projects>프로젝트</a>
+        <a href="#stack" data-skills>기술 역량</a>
         <a href="#how">일하는 방식</a>
         <a href="#contact">연락하기 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
       </nav>
@@ -45,41 +44,70 @@
   </header>
 
   <main id="main">
-    <section class="hero" id="top" aria-labelledby="hero-title">
-      <div class="sky" aria-hidden="true">
-        <i></i><i></i><i></i><i></i><i></i>
-      </div>
-      <div class="wrap hero__copy">
-        <p class="location">
-          <svg aria-hidden="true" viewBox="0 0 16 18"><path fill="currentColor" fill-rule="evenodd" d="M5 0h6v2h2v2h2v6h-2v2h-2v2H9v3H7v-3H5v-2H3v-2H1V4h2V2h2zm1 5v4h4V5z"/></svg>
-          SEOUL, KR <time id="local-time"></time>
-        </p>
-        <h1 class="hero__title" id="hero-title"><mark>근거</mark>를 보여 주는<br>도구를 만듭니다<span>.</span></h1>
-        <p class="hero__lede">창업지원 실무자 <strong>최광범</strong>입니다.<br>지원사업 공고와 법령, 서울의 도시 데이터를 다룹니다.</p>
-        <div class="hero__actions">
-          <a class="btn btn--solid" href="#services">프로젝트 보기 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v18m-8-8 8 8 8-8"/></svg></a>
-          <a class="btn btn--line" href="https://github.com/Choihello" target="_blank" rel="noopener noreferrer">
-            <svg aria-hidden="true" viewBox="0 0 16 16" fill="currentColor" stroke="none"><path d="M8 0C3.58 0 0 3.58 0 8a8 8 0 0 0 5.47 7.59c.4.07.55-.17.55-.38l-.01-1.49c-2.23.48-2.7-1.07-2.7-1.07-.36-.93-.89-1.17-.89-1.17-.72-.49.06-.48.06-.48.8.06 1.22.83 1.22.83.7 1.22 1.87.87 2.33.67.07-.52.28-.87.51-1.07-1.78-.2-3.65-.89-3.65-3.95 0-.88.31-1.6.82-2.16-.08-.2-.35-1.02.08-2.12 0 0 .67-.22 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.28.82 2.16 0 3.07-1.87 3.74-3.66 3.94.29.25.54.73.54 1.48v2.31c0 .21.14.46.55.38A8 8 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
-            GitHub<span class="sr-only">(새 창)</span>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero__layout">
+        <div class="hero__copy">
+          <p class="byline">최광범 <span></span> 창업지원 · 웹 개발</p>
+          <h1 class="hero__title" id="hero-title">창업 현장의 문제를<br><em>코드로</em> 풉니다.</h1>
+          <p class="hero__lede">지원사업을 찾는 지도부터 사업계획서를 검토하는 AI까지, <br>창업팀과 실무자가 쓰는 서비스를 직접 만들고 운영합니다.</p>
+          <div class="hero__actions">
+            <a class="btn btn--solid" href="#services" data-projects>프로젝트 보기 <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v18m-8-8 8 8 8-8"/></svg></a>
+            <a class="btn btn--line" href="https://github.com/Choihello" target="_blank" rel="noopener noreferrer">
+              <svg aria-hidden="true" viewBox="0 0 16 16" fill="currentColor" stroke="none"><path d="M8 0C3.58 0 0 3.58 0 8a8 8 0 0 0 5.47 7.59c.4.07.55-.17.55-.38l-.01-1.49c-2.23.48-2.7-1.07-2.7-1.07-.36-.93-.89-1.17-.89-1.17-.72-.49.06-.48.06-.48.8.06 1.22.83 1.22.83.7 1.22 1.87.87 2.33.67.07-.52.28-.87.51-1.07-1.78-.2-3.65-.89-3.65-3.95 0-.88.31-1.6.82-2.16-.08-.2-.35-1.02.08-2.12 0 0 .67-.22 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.28.82 2.16 0 3.07-1.87 3.74-3.66 3.94.29.25.54.73.54 1.48v2.31c0 .21.14.46.55.38A8 8 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+              GitHub<span class="sr-only">(새 창)</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="showcase" role="region" aria-label="대표 서비스" aria-roledescription="슬라이드 쇼">
+          <a class="device" href="https://kw-startup-universe.vercel.app/" target="_blank" rel="noopener noreferrer" draggable="false">
+            <div class="display">
+              <img src="assets/shots/kw-startup-universe.webp" width="1200" height="750" alt="KW Startup Universe 열기 (새 창)" draggable="false" fetchpriority="high">
+            </div>
+            <div class="base"></div>
           </a>
+          <div class="showcase__bar">
+            <div aria-live="polite" aria-atomic="true">
+              <a class="showcase__title" href="#p-kw"><span>KW Startup Universe</span>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg>
+              </a>
+              <p class="showcase__stack">Three.js · JavaScript · GitHub Actions</p>
+            </div>
+            <div class="pager" hidden>
+              <button type="button" aria-label="이전 서비스" data-step="-1"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M15 5 8 12l7 7"/></svg></button>
+              <span class="counter"><b>01</b> / 03</span>
+              <button type="button" aria-label="다음 서비스" data-step="1"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
-    <nav class="gallery wrap" id="projects" aria-labelledby="projects-title" hidden>
+    <section class="skills" id="skills" aria-label="기술별 프로젝트" hidden>
+      <div class="wrap skills__list">
+        <button type="button" aria-pressed="false"><img src="assets/icons/typescript.svg" width="26" height="26" alt="">TypeScript</button>
+        <button type="button" aria-pressed="false"><img src="assets/icons/nextdotjs.svg" width="26" height="26" alt="">Next.js</button>
+        <button type="button" aria-pressed="false"><img src="assets/icons/python.svg" width="26" height="26" alt="">Python</button>
+        <button type="button" aria-pressed="false"><img src="assets/icons/fastapi.svg" width="26" height="26" alt="">FastAPI</button>
+        <button type="button" aria-pressed="false"><img src="assets/icons/supabase.svg" width="26" height="26" alt="">Supabase</button>
+        <button type="button" aria-pressed="false"><img src="assets/icons/threedotjs.svg" width="26" height="26" alt="">Three.js</button>
+        <button type="button" aria-pressed="false"><img src="assets/icons/githubactions.svg" width="26" height="26" alt="">GitHub Actions</button>
+      </div>
+    </section>
+
+    <section class="gallery wrap" id="projects" aria-labelledby="projects-title" hidden>
       <div class="gallery__head">
-        <h2 id="projects-title">
-          <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M8 3h2v5h2v2h2v1h3v2h-3v1h-2v2h-2v5H8v-5H6v-2H4v-1H1v-2h3v-1h2V8h2zM18 0h2v3h3v2h-3v3h-2V5h-3V3h3zm1 16h2v2h2v2h-2v2h-2v-2h-2v-2h2z"/></svg>
-          프로젝트 둘러보기
-        </h2>
-        <div class="gallery__controls">
-          <span class="counter" aria-live="polite" aria-atomic="true"></span>
-          <button type="button" aria-label="이전 작품" data-step="-1"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 12H4m7 7-7-7 7-7"/></svg></button>
-          <button type="button" aria-label="다음 작품" data-step="1"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
+        <h2 id="projects-title">프로젝트<sup aria-live="polite"></sup></h2>
+        <div class="filters" role="group" aria-label="프로젝트 분류">
+          <button type="button" data-filter="all" aria-pressed="true">전체</button>
+          <button type="button" data-filter="services" aria-pressed="false">서비스</button>
+          <button type="button" data-filter="tools" aria-pressed="false">개발 도구</button>
+          <button type="button" data-filter="contests" aria-pressed="false">공모전</button>
         </div>
       </div>
+      <button class="clear-skill" type="button" hidden></button>
       <ul class="gallery__list"></ul>
-    </nav>
+    </section>
 
     <!-- 서비스 -->
     <section class="section" id="services" aria-labelledby="services-title">
@@ -519,29 +547,29 @@
           <div class="section-head__main">
             <h2 class="section-head__title" id="how-title">일하는 방식</h2>
           </div>
-          <p class="section-head__desc">프로젝트마다 되풀이해 온 습관이에요.</p>
+          <p class="section-head__desc">서비스를 운영하며 직접 측정하고 개선한 사례입니다.</p>
         </header>
 
         <div class="principles">
           <div class="principle">
-            <h3 class="principle__title">재 보고 나서 말해요</h3>
+            <h3 class="principle__title">자동화가 잘 도는지 측정해요</h3>
             <p class="principle__text">GitHub 예약 실행을 44시간 동안 재 보니 132번 중 24번만 돌았어요. 그래서 서울 데이터 수집기는 바깥 크론이 깨우도록 바꿨어요.</p>
-            <p class="principle__src">Seoul Daymap</p>
+            <p class="principle__src"><a href="#p-daymap">Seoul Daymap ↗</a></p>
           </div>
           <div class="principle">
             <h3 class="principle__title">AI가 지어낸 근거를 걸러요</h3>
             <p class="principle__text">AI가 인용한 조문은 법령 색인과 대조해 실제로 있는지 확인해요. 사업계획서 진단기는 일부러 결함을 넣은 문서로 시험해서, 검사 항목마다 얼마나 잡고 얼마나 잘못 잡는지 재요.</p>
-            <p class="principle__src">startup-law-mcp · plan-lint</p>
+            <p class="principle__src"><a href="#p-law">startup-law-mcp ↗</a> · <a href="#p-plan-lint">plan-lint ↗</a></p>
           </div>
           <div class="principle">
             <h3 class="principle__title">비용 상한부터 정해요</h3>
             <p class="principle__text">AI 검사는 한 건에 약 18원, 하루 50건으로 상한을 걸었어요. 수집기는 요금이 1분 단위로 붙어서 실행 시간을 2.3분에서 30초로 줄였어요.</p>
-            <p class="principle__src">plan-lint · Seoul Daymap</p>
+            <p class="principle__src"><a href="#p-plan-lint">plan-lint ↗</a> · <a href="#p-daymap">Seoul Daymap ↗</a></p>
           </div>
         </div>
 
-        <div class="tools-used">
-          <h3 class="tools-used__title">주로 쓰는 기술</h3>
+        <div class="tools-used" id="stack">
+          <h3 class="tools-used__title">기술 역량</h3>
           <dl class="kit">
             <div class="kit__row"><dt>화면</dt><dd>TypeScript · JavaScript · Next.js · Three.js · MapLibre · Leaflet · pixi.js</dd></div>
             <div class="kit__row"><dt>서버·데이터</dt><dd>Python · FastAPI · Supabase(PostgreSQL·RLS) · SQLite · pandas · statsmodels</dd></div>
@@ -553,7 +581,7 @@
       </div>
     </section>
 
-    <!-- 연락: 다시 밤하늘 -->
+    <!-- 연락 -->
     <section class="outro" id="contact" aria-labelledby="contact-title">
       <div class="wrap contact">
         <h2 class="contact__title" id="contact-title">같이 만들 일이 있다면</h2>
@@ -572,6 +600,12 @@
       <p>숫자는 2026년 11월 8~9일에 확인한 값이에요.</p>
     </div>
   </footer>
+  <dialog class="detail">
+    <form method="dialog">
+      <span></span>
+      <button type="submit" aria-label="프로젝트 닫기" autofocus><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></svg></button>
+    </form>
+  </dialog>
   <dialog class="preview" aria-labelledby="preview-title">
     <form method="dialog">
       <h2 id="preview-title"></h2>
